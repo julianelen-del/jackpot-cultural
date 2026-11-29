@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-22T00:29:18.027Z",
-  "weekNumber": 47,
+  "updatedAt": "2026-11-29T00:31:52.525Z",
+  "weekNumber": 48,
   "countries": {
     "AR": {
       "code": "AR",
@@ -16,60 +16,54 @@
       "radioName": "Radio Nacional Folklórica",
       "articles": [
         {
-          "title": "Las letras manuscritas de 'Masters of War' y 'Subterranean Homesick Blues' de Bob Dylan salen a subasta y podrían llegar al millón de dólares",
-          "link": "https://www.infobae.com/cultura/2026/11/21/las-letras-manuscritas-de-masters-of-war-y-subterranean-homesick-blues-de-bob-dylan-salen-a-subasta-y-podrian-llegar-al-millon-de-dolares/",
-          "desc": "Sotheby's pondrá a la venta, en la primera semana de diciembre, los borradores con tachaduras y correcciones de dos clásicos del premio Nobel de Literatura, cuando asombró al mundo con sus canciones..."
+          "title": "El Festival de Cine Israelí SERET celebra su quinta edición argentina con dramas, comedias y un documental sobre el ataque del 7 de octubre",
+          "link": "https://www.infobae.com/cultura/2026/11/28/el-festival-de-cine-israeli-seret-celebra-su-quinta-edicion-argentina-con-dramas-comedias-y-un-documental-sobre-el-ataque-del-7-de-octubre/",
+          "desc": "Del jueves 3 al miércoles 9 de diciembre en Cinemark Palermo, se realiza la muestra más grande de la cinematografía de Israel con películas premiadas en Berlín, Jerusalén y Haifa..."
         },
         {
-          "title": "Justice, los Djs de CircoLoco y el Club Space de Miami: la música electrónica es una protagonista más de ‘Grand Theft Auto VI’",
-          "link": "https://www.infobae.com/cultura/2026/11/21/justice-los-djs-de-circoloco-y-el-club-space-de-miami-la-musica-electronica-es-una-protagonista-mas-de-grand-theft-auto-vi/",
-          "desc": "En la nueva versión del videojuego más famoso del mundo, hay temas inéditos del dúo francés, una radio de la franquicia de fiestas bailables y una detallada recreación del icónico local nocturno de Florida..."
+          "title": "Todo lo que hay que saber sobre la nueva película de ‘Los juegos del hambre’ y sus conexiones con la saga ",
+          "link": "https://www.infobae.com/cultura/2026/11/28/todo-lo-que-hay-que-saber-sobre-la-nueva-pelicula-de-los-juegos-del-hambre-y-sus-conexiones-con-la-saga/",
+          "desc": "‘Amanecer en la cosecha’ es una precuela ambientada 50 años antes de la historia original, con versiones jóvenes de personajes que después reaparecerán, ya adultos, en las famosas películas anteriores..."
         },
         {
-          "title": "Sorpresa en el ámbito cultural porteño: Julio Bocca renunció a la dirección artística del Ballet Estable del Teatro Colón",
-          "link": "https://www.infobae.com/cultura/2026/11/21/sorpresa-en-el-ambito-cultural-porteno-julio-bocca-renuncia-a-la-direccion-artistica-del-ballet-estable-del-teatro-colon/",
-          "desc": "El exbailarín, que nunca ocultó su incomodidad con las estructuras sindicales del coliseo, comunicó su partida en un video informal grabado en la calle; Hernán Cornejo asumirá el cargo en agosto de 2027..."
+          "title": "A medio siglo de su formación en Dublín, U2 vuelve a ponerse en movimiento con el regreso del baterista Larry Mullen Jr. ",
+          "link": "https://www.infobae.com/cultura/2026/11/28/a-medio-siglo-de-su-formacion-en-dublin-u2-vuelve-a-ponerse-en-movimiento-con-el-regreso-del-baterista-larry-mullen-jr/",
+          "desc": "La banda acaba de publicar ‘Carnaval de Luz’, su 16º álbum de estudio, que incluye la última grabación de Dolly Parton y marca el regreso de su formación original para una gira mundial en 2027..."
         }
       ],
       "songs": [
         {
-          "title": "Breakaway",
-          "artist": "Kelly Clarkson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/170x170bb.png",
-          "link": "https://music.apple.com/ar/album/breakaway/275765354?i=275765378&uo=2"
+          "title": "Los Graduados",
+          "artist": "Chano Moreno Charpentier",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c2/97/08/c2970825-ee4c-2336-935e-b512a050188e/artwork.jpg/170x170bb.png",
+          "link": "https://music.apple.com/ar/album/los-graduados/1734700709?i=1734700710&uo=2"
         },
         {
-          "title": "Viva La Vida",
-          "artist": "Coldplay",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/170x170bb.png",
-          "link": "https://music.apple.com/ar/album/viva-la-vida/1122773394?i=1122773680&uo=2"
+          "title": "Long Cool Woman (In a Black Dress) [1999 Remaster]",
+          "artist": "The Hollies",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/eb/16/41eb16f5-2800-629a-c4f3-5ee3fedc60c1/0825646149407.jpg/170x170bb.png",
+          "link": "https://music.apple.com/ar/album/long-cool-woman-in-a-black-dress-1999-remaster/1750080161?i=1750080484&uo=2"
         },
         {
-          "title": "Just the Way You Are",
-          "artist": "Bruno Mars",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/ae/c2/98aec2e1-3be4-0311-1b44-69348fc87abb/075679956484.jpg/170x170bb.png",
-          "link": "https://music.apple.com/ar/album/just-the-way-you-are/576670451?i=576670459&uo=2"
+          "title": "I Gotta Feeling",
+          "artist": "Black Eyed Peas",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/ar/album/i-gotta-feeling/1440768902?i=1440769310&uo=2"
         },
         {
-          "title": "With or Without You",
-          "artist": "U2",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/23/a7/46/23a746ab-5839-c17d-1513-291c81ce1649/17UMGIM84937.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/ar/album/with-or-without-you/1440881975?i=1440881979&uo=2"
+          "title": "Seguir Viviendo Sin Tu Amor",
+          "artist": "Luis Alberto Spinetta",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/55/e3/69/55e3697b-4d34-72e0-2111-57facda544a4/00077779824359.jpg/170x170bb.png",
+          "link": "https://music.apple.com/ar/album/seguir-viviendo-sin-tu-amor/723583622?i=723583764&uo=2"
         },
         {
-          "title": "The Scientist",
-          "artist": "Coldplay",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/170x170bb.png",
-          "link": "https://music.apple.com/ar/album/the-scientist/1122775993?i=1122776155&uo=2"
+          "title": "I Want to Know What Love Is",
+          "artist": "Foreigner",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/17/49/eb1749a8-29a1-83ef-5d0e-ec3394d3d057/075678279669.jpg/170x170bb.png",
+          "link": "https://music.apple.com/ar/album/i-want-to-know-what-love-is/216663946?i=216663961&uo=2"
         }
       ],
       "movies": [
-        {
-          "title": "La odisea",
-          "artist": "Christopher Nolan",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6d/4f/aa/6d4faa20-6501-93dc-5a68-472081d53142/tns.tbqsfiey.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/ar/movie/la-odisea/id6822007631?uo=2"
-        },
         {
           "title": "Los Juegos del Hambre \"Versión en Español\"",
           "artist": "Gary Ross",
@@ -77,10 +71,10 @@
           "link": "https://itunes.apple.com/ar/movie/los-juegos-del-hambre-versi%C3%B3n-en-espa%C3%B1ol/id916419059?uo=2"
         },
         {
-          "title": "El corazón de la bestia",
-          "artist": "David Ayer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/ar/movie/el-coraz%C3%B3n-de-la-bestia/id6812460052?uo=2"
+          "title": "La odisea",
+          "artist": "Christopher Nolan",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6d/4f/aa/6d4faa20-6501-93dc-5a68-472081d53142/tns.tbqsfiey.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/ar/movie/la-odisea/id6822007631?uo=2"
         },
         {
           "title": "Los juegos del hambre: En llamas",
@@ -89,10 +83,16 @@
           "link": "https://itunes.apple.com/ar/movie/los-juegos-del-hambre-en-llamas/id808328030?uo=2"
         },
         {
-          "title": "Los Juegos del Hambre: La Balada de los Pájaros Cantores y las Serpientes",
+          "title": "Los juegos del hambre: Sinsajo - Parte 1",
           "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e0/96/89/e096899d-1624-f998-67d8-fde70aa72dc1/THG_BSS_iTunes_Transactional-Movies-Cover_LAS.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/ar/movie/los-juegos-del-hambre-la-balada-de-los-p%C3%A1jaros/id1715087295?uo=2"
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/23/ea/a1/23eaa16b-e89c-7405-9c32-a3a6819faf71/iTunes_Mockingjay-Pt1_2000x3000_LAS.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/ar/movie/los-juegos-del-hambre-sinsajo-parte-1/id938538816?uo=2"
+        },
+        {
+          "title": "Los Juegos Del Hambre: Sinsajo - El Final",
+          "artist": "Francis Lawrence",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a7/e3/f0/a7e3f0fe-22b1-c7c4-9e8b-72c5c8e5a6d5/THG_Mockingjay-Pt2_iTunes_Transactional-Movies-Cover_LAS.png/115x170bb.png",
+          "link": "https://itunes.apple.com/ar/movie/los-juegos-del-hambre-sinsajo-el-final/id1055440915?uo=2"
         }
       ],
       "books": [
@@ -145,22 +145,28 @@
       "radioName": "Radio Educación 1060 AM",
       "articles": [
         {
-          "title": "Cultura UNAM dio a conocer a nuevos directivos; Guadalupe Alonso, a la televisora universitaria   ",
-          "link": "https://www.jornada.com.mx/2026/11/21/cultura/a05n2cul?partner=rss",
-          "desc": "El rector de la Universidad Nacional Autónoma de México (UNAM), Leonardo Lomelí Vanegas, en acuerdo con la coordinadora de Difusión Cultural, Rosa Beltrán, designó el jueves pasado a la productora Guadalupe Alonso titular de la Dirección General de Televisión Universitaria (Tv UN..."
+          "title": "Critica la Presidenta que la FIL cobre entrada   ",
+          "link": "https://www.jornada.com.mx/2026/11/28/cultura/a02n2cul?partner=rss",
+          "desc": "En la víspera del inicio de la edición 40 de la Feria Internacional del Libro (FIL) de Guadalajara, la presidenta Claudia Sheinbaum Pardo criticó que se cobre “para poder entrar”, a diferencia del encuentro editorial que se organiza en el Zócalo capitalino, “el cual es más popula..."
         },
         {
-          "title": "Por primera vez, el Inehrm otorga entre sus galardones el Premio Adolfo Gilly    ",
-          "link": "https://www.jornada.com.mx/2026/11/21/cultura/a05n1cul?partner=rss",
-          "desc": "Efectuada en el contexto del 116 aniversario del inicio de la Revolución Mexicana, la entrega de los Premios Instituto Nacional de Estudios Históricos de las Revoluciones de México (Inehrm) 2026 tuvo especial significado para esa institución, no sólo por llevarse a cabo en medio ..."
+          "title": "Inauguran en Iguala la segunda Miscelánea Cultural en honor a Gritón   ",
+          "link": "https://www.jornada.com.mx/2026/11/28/cultura/a04n2cul?partner=rss",
+          "desc": "Iguala, Gro., En honor al activista y artista plástico, Antonio Rafael Ortiz Herrera Gritón, el gobierno de Iguala, Guerrero, inauguró ayer la segunda Miscelánea Cultural, que lleva su nombre; autoridades locales y asesores culturales de la Ciudad de México respaldaron el acto...."
         },
         {
-          "title": "Adriana Castillo Román*: Arnaldo Coen: el artista que hizo visible lo invisible   ",
-          "link": "https://www.jornada.com.mx/2026/11/21/cultura/a04a1cul?partner=rss",
-          "desc": "La muerte de Arnaldo Coen marca el fin de una trayectoria singular en las artes visuales de México. Explorador incansable de las posibilidades creativas, fue uno de los protagonistas de la renovación artística mexicana del siglo XX. Su obra dialogó con la música, la literatura, l..."
+          "title": "Diputados aprueban ampliar protección al patrimonio cultural mexicano   ",
+          "link": "https://www.jornada.com.mx/2026/11/28/cultura/a05n2cul?partner=rss",
+          "desc": "La Comisión de Cultura y Cinematografía de la Cámara de Diputados aprobó ayer la iniciativa enviada por la presidenta Claudia Sheinbaum Pardo mediante la cual se busca ampliar los controles para proteger el patrimonio cultural de México y regular su exportación definitiva al extr..."
         }
       ],
       "songs": [
+        {
+          "title": "With the Clouds",
+          "artist": "Jin",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/a5/17/02a5174c-8d20-2ea0-28e6-534ba669a744/198704508196_Cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/mx/album/with-the-clouds/1814717484?i=1814717492&uo=2"
+        },
         {
           "title": "BbY WOW",
           "artist": "KAROL G, Judeline & rusowsky",
@@ -168,28 +174,22 @@
           "link": "https://music.apple.com/mx/album/bby-wow/6796864741?i=6796864754&uo=2"
         },
         {
-          "title": "El Ojo Alegre",
-          "artist": "Lucero & Majo Aguilar",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/6b/fc/db6bfc5f-d011-439a-6d60-daecfe14bc42/711641082644.jpg/170x170bb.png",
-          "link": "https://music.apple.com/mx/album/el-ojo-alegre/6830373730?i=6830373870&uo=2"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+          "link": "https://music.apple.com/mx/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2"
         },
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/mx/album/flower-in-a-hurricane-from-gtavi-original-score/6827656134?i=6827658231&uo=2"
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/mx/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
         },
         {
-          "title": "ORIGAMI (&TEAM)",
-          "artist": "SANTOS BRAVOS & &TEAM",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/df/e9/08dfe9ad-6830-1c4a-3ea3-d8f0d7b59a5b/823375558811_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/mx/album/origami-team/6827789110?i=6827789113&uo=2"
-        },
-        {
-          "title": "Bonito, Bonito",
-          "artist": "Thiago Navarro Music",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/mx/album/bonito-bonito/6810810194?i=6810810195&uo=2"
+          "title": "Last Christmas (Single Version)",
+          "artist": "Wham!",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/170x170bb.png",
+          "link": "https://music.apple.com/mx/album/last-christmas-single-version/202117886?i=202117984&uo=2"
         }
       ],
       "movies": [
@@ -212,16 +212,16 @@
           "link": "https://itunes.apple.com/mx/movie/los-juegos-del-hambre-en-llamas/id808328030?uo=2"
         },
         {
-          "title": "Spider-man: Un nuevo día",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/83/89/2f/83892f4d-a5c0-1c4d-cae5-9f61212c4df8/DP_10546099_SpiderManBrandNewDay_2026_IT_AM_2000x3000_Poster_MEX.png/115x170bb.png",
-          "link": "https://itunes.apple.com/mx/movie/spider-man-un-nuevo-d%C3%ADa/id6793590242?uo=2"
-        },
-        {
           "title": "El corazón de la bestia",
           "artist": "David Ayer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/mx/movie/el-coraz%C3%B3n-de-la-bestia/id6812460052?uo=2"
+        },
+        {
+          "title": "Spider-man: Un nuevo día",
+          "artist": "Destin Daniel Cretton",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/83/89/2f/83892f4d-a5c0-1c4d-cae5-9f61212c4df8/DP_10546099_SpiderManBrandNewDay_2026_IT_AM_2000x3000_Poster_MEX.png/115x170bb.png",
+          "link": "https://itunes.apple.com/mx/movie/spider-man-un-nuevo-d%C3%ADa/id6793590242?uo=2"
         }
       ],
       "books": [
@@ -274,27 +274,39 @@
       "radioName": "WNYC 93.9 FM",
       "articles": [
         {
-          "title": "Paolo Bulgari, who turned a family jewelry business into a global brand, dies at 89",
-          "link": "https://www.npr.org/2026/11/21/g-s1-154971/bulgari-jewelry-obit",
-          "desc": "The Italian jewelry magnate led the Bulgari brand through decades of international expansion, building its reputation for bold gemstones, distinctive designs and Italian glamour...."
+          "title": "From mispronunciation to malapropism, this podcast looks at common language mess-ups",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
+          "desc": "NPR's Felix Contreras speaks with Fletcher Powell, host of KMUW \"You're Saying It Wrong\" podcast...."
         },
         {
-          "title": "Bayer reaches Roundup settlement that could cost the company billions",
-          "link": "https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement",
-          "desc": "The money will go to thousands of people who have been or will be diagnosed with non-Hodgkin lymphoma – a blood cancer linked to the herbicide...."
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "desc": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform...."
         },
         {
-          "title": "'Wait Wait' for November 21, 2026: With Not My Job guest William Jackson Harper",
-          "link": "https://www.npr.org/2026/11/21/g-s1-154763/wait-wait-for-november-21-2026-with-not-my-job-guest-william-jackson-harper",
-          "desc": "This week, Wait Wait is live in Chicago with host Peter Sagal, special guest William Jackson Harper and panelists Tom Bodett, Luke Burbank, and Tig Notaro..."
+          "title": "'Wait Wait' for November 28, 2026: Our Thanksgiving special!",
+          "link": "https://www.npr.org/2026/11/28/g-s1-155521/wait-wait-for-november-28-2026-our-thanksgiving-special",
+          "desc": "This week, we give thanks for past guests, including Brandi Carlile, Leslie Jones, Phil Pritchard, and Stephen Malkmus..."
         }
       ],
       "songs": [
         {
-          "title": "Just A Woman",
-          "artist": "Lainey Wilson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/13/5d/92135d81-90ce-eed6-76ba-c9cc2d35f613/4099964306293.jpg/170x170bb.png",
-          "link": "https://music.apple.com/us/album/just-a-woman/6831322525?i=6831322526&uo=2"
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+        },
+        {
+          "title": "Mr. Know It All",
+          "artist": "Teddy Swims",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/fb/0b/7efb0b1b-8e34-5bd0-99ee-eafc83b8d5c7/054391217349.jpg/170x170bb.png",
+          "link": "https://music.apple.com/us/album/mr-know-it-all/1889361601?i=1889361602&uo=2"
+        },
+        {
+          "title": "Babydoll",
+          "artist": "Jamie Miller",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/us/album/babydoll/6794168372?i=6794168373&uo=2"
         },
         {
           "title": "Choosin' Texas",
@@ -303,36 +315,24 @@
           "link": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=2"
         },
         {
-          "title": "Revival",
-          "artist": "The Red Clay Strays",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/7a/e4/7a7ae4aa-c96a-bc93-5d04-7c03aa5f35f5/196874013465.jpg/170x170bb.png",
-          "link": "https://music.apple.com/us/album/revival/1893402542?i=1893402858&uo=2"
-        },
-        {
-          "title": "I’m a Song (feat. Chris Stapleton)",
-          "artist": "Stephen Wilson Jr.",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/f4/19/9ff41976-2fb2-8e00-9fe8-8f3f58129a19/26UM1IM33082.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/us/album/im-a-song-feat-chris-stapleton/6825916810?i=6825916828&uo=2"
-        },
-        {
-          "title": "Flower In A Hurricane",
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
-          "link": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+          "title": "Joy.",
+          "artist": "RAYE, Absolutely & Amma",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/170x170bb.png",
+          "link": "https://music.apple.com/us/album/joy/1871085677?i=1871086036&uo=2"
         }
       ],
       "movies": [
+        {
+          "title": "You Can See Everything",
+          "artist": "Nathan Fielder & Lance Oppenheim",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/20/09/29200956-5d33-cef5-ad02-8e290100f4e9/A24-YouCanSeeEverything-Transactional-Movies-Cover.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/us/movie/you-can-see-everything/id6829126960?uo=2"
+        },
         {
           "title": "The Odyssey (2026)",
           "artist": "Christopher Nolan",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/us/movie/the-odyssey-2026/id6821732138?uo=2"
-        },
-        {
-          "title": "Heart of the Beast",
-          "artist": "David Ayer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/us/movie/heart-of-the-beast/id6808370288?uo=2"
         },
         {
           "title": "Spider-Man: Brand New Day",
@@ -341,16 +341,16 @@
           "link": "https://itunes.apple.com/us/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "Verity",
-          "artist": "Michael Showalter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/us/movie/verity/id6808034868?uo=2"
+          "title": "Heart of the Beast",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/us/movie/heart-of-the-beast/id6808370288?uo=2"
         },
         {
-          "title": "Resident Evil (2026)",
-          "artist": "Zach Cregger",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/us/movie/resident-evil-2026/id6807575287?uo=2"
+          "title": "Coyote vs. Acme",
+          "artist": "Dave Green",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/115x170bb.png",
+          "link": "https://itunes.apple.com/us/movie/coyote-vs-acme/id6805025142?uo=2"
         }
       ],
       "books": [
@@ -403,40 +403,22 @@
       "radioName": "Rádio USP FM",
       "articles": [
         {
-          "title": "Roberto Carlos e Maria Bethânia gravam clipe em estúdio para especial do cantor",
-          "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/21/roberto-carlos-e-maria-bethania-gravam-clipe-em-estudio-para-exibicao-no-especial-do-cantor.ghtml",
-          "desc": "Roberto Carlos e Maria Bethânia se encontram no Estúdio Amigo, do cantor, para gravação de clipe que será exibido no programa de fim de ano do artista na TV Globo\nReprodução / Instagram oficial Roberto Carlos\n♫ NOTÍCIA\n♬ Roberto Carlos e Maria Bethânia trabalharam no feriado da C..."
+          "title": "Joanna se une à cantora de música cristã Karen Keldani em EP de Natal",
+          "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/joanna-se-une-a-cantora-de-musica-crista-karen-keldani-em-ep-de-natal.ghtml",
+          "desc": "Karen Keldani (à esquerda) e Joanna lançam o EP 'Duas vozes e um só Natal'\nDivulgação\n♫ NOTÍCIA\n♬ Então é Natal? Ainda não, mas, como dezembro já se aproxima, é hora de os artistas apresentarem discos gravados com repertório natalino. Cantora projetada em 1979 no universo da MPB,..."
         },
         {
-          "title": "Sobre a arte da capa de Alaíde Costa...",
-          "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/21/sobre-a-arte-da-capa-de-alaide-costa.ghtml",
-          "desc": "Capa do álbum 'Meu vício na dor de amar demais', de Alaíde Costa\nFábio Audi / Divulgação\n♫ PRIMEIRA PESSOA DO SINGULAR\n♬ “É a capa do ano!”. A sentença foi proferida pelo jornalista e pesquisador musical Rodrigo Nogueira ao ver exposta aqui nesta coluna no g1 a capa de “Meu vício..."
+          "title": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
+          "link": "https://g1.globo.com/mundo/noticia/2026/11/28/erika-cheung-a-jovem-que-cresceu-na-pobreza-e-expos-a-fraude-milionaria-de-elizabeth-holmes-na-theranos.ghtml",
+          "desc": "Erika Cheung, em seu primeiro emprego e com apenas 22 anos, ousou denunciar a empresa de tecnologia Theranos e sua fundadora\nGetty Images\nVocê provavelmente conhece uma das protagonistas desta história: Elizabeth Holmes, a mulher que simbolizou o potencial da tecnologia e depois ..."
         },
         {
-          "title": "Nasce filho de Tati Machado; apresentadora publicou primeira foto de Rafael nas redes sociais",
-          "link": "https://g1.globo.com/pop-arte/noticia/2026/11/21/nasce-filho-de-tati-machado.ghtml",
-          "desc": "Nasce filho de Tati Machado; apresentadora publica 1ª foto do filho nas redes socias\nO filho da apresentadora Tati Machado nasceu na última terça-feira (17) . O anúncio foi feito só na manhã deste sábado (21) nas redes sociais.\n\"Nosso primeiro encontro. Bem-vindo, Rafael\", escrev..."
+          "title": "Martinho da Vila canta músicas de Gilberto Gil, Jorge Ben Jor, Pedro Luís e Xande de Pilares entre os sambas autorais do álbum 'Criações 88'",
+          "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/martinho-da-vila-canta-musicas-de-gilberto-gil-jorge-ben-jor-pedro-luis-e-xande-de-pilares-entre-os-sambas-autorais-do-album-criacoes-88.ghtml",
+          "desc": "Martinho da Vila lança o álbum 'Criações 88' na quarta-feira, 2 de dezembro, Dia Nacional do Samba\nDivulgação\n♫ NOTÍCIA\n♬ “Criações 88” é o título do álbum de músicas inéditas que Martinho da Vila lançará na quarta-feira, 2 de dezembro, Dia Nacional do Samba. \nO nome do álbum car..."
         }
       ],
       "songs": [
-        {
-          "title": "Flower In A Hurricane",
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
-          "link": "https://music.apple.com/br/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
-        },
-        {
-          "title": "I Want You",
-          "artist": "ENHYPEN",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/3d/d5/263dd5d0-a22e-8f2c-a383-766220d450e7/823375532705_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/br/album/i-want-you/6824959794?i=6824959795&uo=2"
-        },
-        {
-          "title": "Unlearn",
-          "artist": "Kehlani",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ea/6c/daea6c92-0990-d691-3283-6f019c4c8529/075679584670.jpg/170x170bb.png",
-          "link": "https://music.apple.com/br/album/unlearn/1885055310?i=1885055434&uo=2"
-        },
         {
           "title": "Breakaway",
           "artist": "Kelly Clarkson",
@@ -444,10 +426,28 @@
           "link": "https://music.apple.com/br/album/breakaway/275765354?i=275765378&uo=2"
         },
         {
-          "title": "Sweet Like Candy",
-          "artist": "Camila Cabello",
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
-          "link": "https://music.apple.com/br/album/sweet-like-candy/6812476961?i=6812477314&uo=2"
+          "link": "https://music.apple.com/br/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+        },
+        {
+          "title": "Pós (Ao Vivo)",
+          "artist": "Felipe e Rodrigo",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/ac/80/55ac8010-26ff-2719-6218-e5419e64b127/1200220202775.jpg/170x170bb.png",
+          "link": "https://music.apple.com/br/album/p%C3%B3s-ao-vivo/6815826568?i=6815826572&uo=2"
+        },
+        {
+          "title": "Sou + Você",
+          "artist": "Racionais MC's",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/170x170bb.png",
+          "link": "https://music.apple.com/br/album/sou-voc%C3%AA/1198317040?i=1198317073&uo=2"
+        },
+        {
+          "title": "Like a Prayer (Extended Mix)",
+          "artist": "Eliad Cohen, Erik Vilar & Refael",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/77/91/2d77910b-1b5b-033f-6800-1474c78837a9/4065328986531.png/170x170bb.png",
+          "link": "https://music.apple.com/br/album/like-a-prayer-extended-mix/6832493054?i=6832493205&uo=2"
         }
       ],
       "movies": [
@@ -458,28 +458,28 @@
           "link": "https://itunes.apple.com/br/movie/a-odisseia/id6822007631?uo=2"
         },
         {
-          "title": "Coração Selvagem",
-          "artist": "David Ayer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2c/69/70/2c6970ed-1238-f879-d804-e6b73d93172f/Heart_of_the_Beast_BR_2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/br/movie/cora%C3%A7%C3%A3o-selvagem/id6812460052?uo=2"
-        },
-        {
-          "title": "Jogos Vorazes a Cantiga dos Pássaros e das Serpentes",
-          "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/b5/67/3fb5674a-e4e5-54cd-fc16-90e40dcaf799/THG_BSS_iTunes_Transactional-Movies-Cover_BPO.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/br/movie/jogos-vorazes-a-cantiga-dos-p%C3%A1ssaros-e-das-serpentes/id1715087295?uo=2"
-        },
-        {
           "title": "Verity",
           "artist": "Michael Showalter",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/br/movie/verity/id6808034868?uo=2"
         },
         {
-          "title": "Homem-Aranha: Um Novo Dia",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/5f/e0/5d/5fe05d1d-6877-7942-c8c5-1881adf9a815/DP_10558267_SpiderManBrandNewDay_2026_IT_AM_2000x3000_Poster_Brazil.png/115x170bb.png",
-          "link": "https://itunes.apple.com/br/movie/homem-aranha-um-novo-dia/id6793590242?uo=2"
+          "title": "Coração Selvagem",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2c/69/70/2c6970ed-1238-f879-d804-e6b73d93172f/Heart_of_the_Beast_BR_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/br/movie/cora%C3%A7%C3%A3o-selvagem/id6812460052?uo=2"
+        },
+        {
+          "title": "Jogos Vorazes \"Versão em Português\"",
+          "artist": "Gary Ross",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/97/27/22/97272283-ffa4-2d25-b7e3-be55138a4026/TEF-9450-D54365-V001-TheHungerGames_Brazil_iTunes_Poster.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/br/movie/jogos-vorazes-vers%C3%A3o-em-portugu%C3%AAs/id916398575?uo=2"
+        },
+        {
+          "title": "Jogos Vorazes a Cantiga dos Pássaros e das Serpentes",
+          "artist": "Francis Lawrence",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/b5/67/3fb5674a-e4e5-54cd-fc16-90e40dcaf799/THG_BSS_iTunes_Transactional-Movies-Cover_BPO.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/br/movie/jogos-vorazes-a-cantiga-dos-p%C3%A1ssaros-e-das-serpentes/id1715087295?uo=2"
         }
       ],
       "books": [
@@ -539,48 +539,48 @@
       ],
       "songs": [
         {
-          "title": "Breakaway",
-          "artist": "Kelly Clarkson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/170x170bb.png",
-          "link": "https://music.apple.com/co/album/breakaway/275765354?i=275765378&uo=2"
+          "title": "Cozy Little Christmas",
+          "artist": "Katy Perry",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e6/fc/5fe6fcd3-81f1-0491-c2aa-8dccf7f0e5e3/26UM1IM47564.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/co/album/cozy-little-christmas/6839374755?i=6839374945&uo=2"
         },
         {
-          "title": "O Wa",
-          "artist": "Kapo",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ab/f9/bcabf9a4-bd5c-6244-5cef-5dfb2dcc0569/196874938072.jpg/170x170bb.png",
-          "link": "https://music.apple.com/co/album/o-wa/6830960072?i=6830960075&uo=2"
+          "title": "BbY WOW",
+          "artist": "KAROL G, Judeline & rusowsky",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/co/album/bby-wow/6796864741?i=6796864754&uo=2"
         },
         {
-          "title": "Se Enriquecio El Arruinao",
-          "artist": "Gildardo Montoya",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/7f/d5/287fd58f-50aa-5b9b-6aef-36d3e4c40d91/656465354969.jpg/170x170bb.png",
-          "link": "https://music.apple.com/co/album/se-enriquecio-el-arruinao/6817580626?i=6817580885&uo=2"
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/co/album/jingle-bell-rock/1358462130?i=1358462132&uo=2"
         },
         {
-          "title": "No Volveré",
-          "artist": "Mariachi Divas De Cindy Shea & Lupita Infante",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/a8/84/31a884d6-c7b7-d133-4ce6-57fe8def6993/8718521249755.jpg/170x170bb.png",
-          "link": "https://music.apple.com/co/album/no-volver%C3%A9/1895777206?i=6764430831&uo=2"
+          "title": "Cozy Little Christmas (Night Of A Lifetime Live)",
+          "artist": "Katy Perry",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e6/fc/5fe6fcd3-81f1-0491-c2aa-8dccf7f0e5e3/26UM1IM47564.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/co/album/cozy-little-christmas-night-of-a-lifetime-live/6839374755?i=6839374956&uo=2"
         },
         {
-          "title": "ORIGAMI (&TEAM)",
-          "artist": "SANTOS BRAVOS & &TEAM",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/df/e9/08dfe9ad-6830-1c4a-3ea3-d8f0d7b59a5b/823375558811_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/co/album/origami-team/6827789110?i=6827789113&uo=2"
+          "title": "Bonito, Bonito",
+          "artist": "Thiago Navarro Music",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/co/album/bonito-bonito/6810810194?i=6810810195&uo=2"
         }
       ],
       "movies": [
-        {
-          "title": "La odisea",
-          "artist": "Christopher Nolan",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6d/4f/aa/6d4faa20-6501-93dc-5a68-472081d53142/tns.tbqsfiey.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/co/movie/la-odisea/id6822007631?uo=2"
-        },
         {
           "title": "Los Juegos del Hambre \"Versión en Español\"",
           "artist": "Gary Ross",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video4/v4/b8/fc/b6/b8fcb60a-007b-12b2-716d-847955c23f6d/TEF-9450-D53935-V001-TheHungerGames_Argentina_iTunes_Poster.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/co/movie/los-juegos-del-hambre-versi%C3%B3n-en-espa%C3%B1ol/id916419059?uo=2"
+        },
+        {
+          "title": "La odisea",
+          "artist": "Christopher Nolan",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6d/4f/aa/6d4faa20-6501-93dc-5a68-472081d53142/tns.tbqsfiey.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/co/movie/la-odisea/id6822007631?uo=2"
         },
         {
           "title": "Los juegos del hambre: En llamas",
@@ -589,16 +589,16 @@
           "link": "https://itunes.apple.com/co/movie/los-juegos-del-hambre-en-llamas/id808328030?uo=2"
         },
         {
-          "title": "Los Juegos del Hambre: La Balada de los Pájaros Cantores y las Serpientes",
-          "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/73/80/6a73801d-2e33-527b-fc06-9753974b462e/THG_BSS_iTunes_Transactional-Movies-Cover_LAS.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/co/movie/los-juegos-del-hambre-la-balada-de-los-p%C3%A1jaros/id1715087295?uo=2"
-        },
-        {
           "title": "El corazón de la bestia",
           "artist": "David Ayer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/co/movie/el-coraz%C3%B3n-de-la-bestia/id6812460052?uo=2"
+        },
+        {
+          "title": "Los Juegos del Hambre: La Balada de los Pájaros Cantores y las Serpientes",
+          "artist": "Francis Lawrence",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/73/80/6a73801d-2e33-527b-fc06-9753974b462e/THG_BSS_iTunes_Transactional-Movies-Cover_LAS.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/co/movie/los-juegos-del-hambre-la-balada-de-los-p%C3%A1jaros/id1715087295?uo=2"
         }
       ],
       "books": [
@@ -658,34 +658,34 @@
       ],
       "songs": [
         {
-          "title": "Flower In A Hurricane",
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
-          "link": "https://music.apple.com/cl/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+          "link": "https://music.apple.com/cl/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2"
         },
         {
-          "title": "Breakaway",
-          "artist": "Kelly Clarkson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/170x170bb.png",
-          "link": "https://music.apple.com/cl/album/breakaway/275765354?i=275765378&uo=2"
+          "title": "De Música Ligera",
+          "artist": "Soda Stereo",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/18/68/601868f7-68ba-9416-af42-b26b2f68035f/mzi.qyqtvoxs.jpg/170x170bb.png",
+          "link": "https://music.apple.com/cl/album/de-m%C3%BAsica-ligera/321882757?i=321882958&uo=2"
         },
         {
-          "title": "BABY ANGEL",
-          "artist": "NAYEON",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/91/1f/fe911f93-d930-224b-db86-55e09d9527a0/8809928956206_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/cl/album/baby-angel/6828812151?i=6828812164&uo=2"
+          "title": "BbY WOW",
+          "artist": "KAROL G, Judeline & rusowsky",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/cl/album/bby-wow/6796864741?i=6796864754&uo=2"
         },
         {
-          "title": "Sun Showers (From \"The Angry Birds Movie 3”)",
-          "artist": "JISOO",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/d9/fd/94d9fdd8-e447-8738-3de3-7390f028d0a7/054391209474.jpg/170x170bb.png",
-          "link": "https://music.apple.com/cl/album/sun-showers-from-the-angry-birds-movie-3/6829004089?i=6829004090&uo=2"
+          "title": "Bonito, Bonito",
+          "artist": "Thiago Navarro Music",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/cl/album/bonito-bonito/6810810194?i=6810810195&uo=2"
         },
         {
-          "title": "Thunderstruck",
+          "title": "Back In Black",
           "artist": "AC/DC",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/170x170bb.png",
-          "link": "https://music.apple.com/cl/album/thunderstruck/575998519?i=575998661&uo=2"
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/170x170bb.png",
+          "link": "https://music.apple.com/cl/album/back-in-black/574050396?i=574050602&uo=2"
         }
       ],
       "movies": [
@@ -708,10 +708,10 @@
           "link": "https://itunes.apple.com/cl/movie/los-juegos-del-hambre-versi%C3%B3n-en-espa%C3%B1ol/id916419059?uo=2"
         },
         {
-          "title": "Spider-man: Un nuevo día",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/83/89/2f/83892f4d-a5c0-1c4d-cae5-9f61212c4df8/DP_10546099_SpiderManBrandNewDay_2026_IT_AM_2000x3000_Poster_MEX.png/115x170bb.png",
-          "link": "https://itunes.apple.com/cl/movie/spider-man-un-nuevo-d%C3%ADa/id6793590242?uo=2"
+          "title": "Los juegos del hambre: En llamas",
+          "artist": "Francis Lawrence",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8f/e8/ae/8fe8ae7a-e030-0fde-37e3-93e6b5323435/iTunes_HungerGames_CatchingFire_2000x3000_LAS.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/cl/movie/los-juegos-del-hambre-en-llamas/id808328030?uo=2"
         },
         {
           "title": "Los Juegos del Hambre: La Balada de los Pájaros Cantores y las Serpientes",
@@ -777,34 +777,34 @@
       ],
       "songs": [
         {
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/es/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+        },
+        {
           "title": "Bonito, Bonito",
           "artist": "Thiago Navarro Music",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
           "link": "https://music.apple.com/es/album/bonito-bonito/6810810194?i=6810810195&uo=2"
         },
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/es/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+          "title": "Breakaway",
+          "artist": "Kelly Clarkson",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/de/2a/43de2abe-8213-d6bd-6e55-dadc4a8a6cd7/mzi.rcqjswky.jpg/170x170bb.png",
+          "link": "https://music.apple.com/es/album/breakaway/259987931?i=259987944&uo=2"
         },
         {
-          "title": "BbY WOW",
-          "artist": "KAROL G, Judeline & rusowsky",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754&uo=2"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+          "link": "https://music.apple.com/es/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2"
         },
         {
           "title": "Movin' To The Sun",
           "artist": "HUGEL, Imael Angel & Ultra Naté",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
           "link": "https://music.apple.com/es/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
-        },
-        {
-          "title": "La Nieve (Original song from the film La Bola Negra)",
-          "artist": "Guitarricadelafuente",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/22/f7/f222f717-46b7-651c-76d1-e79e4ea28713/196874767580.jpg/170x170bb.png",
-          "link": "https://music.apple.com/es/album/la-nieve-original-song-from-the-film-la-bola-negra/6810331746?i=6810331747&uo=2"
         }
       ],
       "movies": [
@@ -815,16 +815,16 @@
           "link": "https://itunes.apple.com/es/movie/la-odisea/id6822007631?uo=2"
         },
         {
+          "title": "En el corazón de la bestia",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f8/d3/a3/f8d3a364-1576-43c2-ff53-3f11978ef2dc/Heart_of_the_Beast_ES_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/es/movie/en-el-coraz%C3%B3n-de-la-bestia/id6812460052?uo=2"
+        },
+        {
           "title": "Los Juegos del Hambre (The Hunger Games)",
           "artist": "Gary Ross",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/67/a3/fc/67a3fc16-0425-cca6-27cf-ddd901b5600d/poster_ES.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/es/movie/los-juegos-del-hambre-the-hunger-games/id554271655?uo=2"
-        },
-        {
-          "title": "El motín",
-          "artist": "Jean-François Richet",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c9/c8/1f/c9c81f3f-17c1-7d4e-ddb6-6c2d9ea9aacb/ElMotin-Artwork-2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/es/movie/el-mot%C3%ADn/id6825369852?uo=2"
         },
         {
           "title": "Spider-Man: Brand New Day",
@@ -833,10 +833,10 @@
           "link": "https://itunes.apple.com/es/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "Los juegos del hambre: Sinsajo parte 2",
-          "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3a/85/3c/3a853cb7-5679-77d4-8311-0a99156d9112/HungerGamesMockingJayP2_2015_ITUNES_2000x3000_LAS.png/115x170bb.png",
-          "link": "https://itunes.apple.com/es/movie/los-juegos-del-hambre-sinsajo-parte-2/id1468976419?uo=2"
+          "title": "John Wick",
+          "artist": "Chad Stahelski",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4b/43/d7/4b43d737-bea1-b8ed-131f-b771846f5d75/iTunes_JohnWick_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/es/movie/john-wick/id928911988?uo=2"
         }
       ],
       "books": [
@@ -889,19 +889,9 @@
       "radioName": "Capital UK London",
       "articles": [
         {
-          "title": "Home Alone sequel reportedly in development with Macaulay Culkin returning",
-          "link": "https://www.theguardian.com/film/2026/nov/20/home-alone-sequel-macaulay-culkin",
-          "desc": "Christmas comedy hit is set for a follow-up from the point of view of the father with Seth Rogen as writer and producerA Home Alone sequel is reportedly in development with original star Macaulay Culkin set to return.According to Puck’s Matthew Belloni, Culkin met with Disney exe..."
-        },
-        {
-          "title": "Seth Meyers on Elon Musk saying he’s not Maga: ‘Trump’s closest allies are scrambling to get away’",
-          "link": "https://www.theguardian.com/culture/2026/nov/20/seth-meyers-elon-musk-maga-trump",
-          "desc": "Late-night hosts discussed Musk distancing himself from Trump as the president palled around with Putin in ChinaLate-night hosts mocked Elon Musk’s claim that he is “not Maga” and Donald Trump’s cozy summit with Xi Jinping and his “friend” Vladimir Putin. Continue reading......"
-        },
-        {
-          "title": "Melania: the series review – so bad it robbed me of my capacity to discern time and space",
-          "link": "https://www.theguardian.com/tv-and-radio/2026/nov/20/melania-review-tv-documentary-prime",
-          "desc": "The first lady’s two-part TV documentary is a dead-eyed advert that barely manages to masquerade as entertainment. Calling it thin gruel would be an insult to the gruel industryPreviously on Melania: earlier this year – either because it found her a compelling subject, or because..."
+          "title": "Edición Cultural Semanal de Reino Unido",
+          "link": "https://www.theguardian.com/culture/rss",
+          "desc": "Consulta la portada oficial de The Guardian — Culture (Abierto sin suscripción) para ver la cartelera de espectáculos de esta semana."
         }
       ],
       "songs": [
@@ -918,22 +908,22 @@
           "link": "https://music.apple.com/gb/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
         },
         {
+          "title": "Run Away with Me",
+          "artist": "Carly Rae Jepsen",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ab/59/e5ab592a-b677-d1ad-f3f2-85325b16cd38/15UMGIM32333.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/gb/album/run-away-with-me/1442396574?i=1442396577&uo=2"
+        },
+        {
+          "title": "Another Year",
+          "artist": "James Blunt",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/5e/b1/375eb118-1625-93c3-4191-2829e7daa3b5/1200220258451.jpg/170x170bb.png",
+          "link": "https://music.apple.com/gb/album/another-year/6830352299?i=6830352301&uo=2"
+        },
+        {
           "title": "Stop The Wedding!",
           "artist": "Ashe",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/170x170bb.png",
           "link": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=2"
-        },
-        {
-          "title": "Love Language",
-          "artist": "Sugababes",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/bd/e4/e4bde4d5-26bc-5d3a-9e28-f1472b0126c5/885288536294.jpg/170x170bb.png",
-          "link": "https://music.apple.com/gb/album/love-language/6809396653?i=6809397026&uo=2"
-        },
-        {
-          "title": "Movin' To The Sun",
-          "artist": "HUGEL, Imael Angel & Ultra Naté",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
-          "link": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
         }
       ],
       "movies": [
@@ -950,10 +940,10 @@
           "link": "https://itunes.apple.com/gb/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "Michael (2026)",
-          "artist": "Antoine Fuqua",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c1/e1/f1/c1e1f128-c246-4d13-ec0c-e6bee9a2170a/UNI_MICHAEL_2026_TH_ITUNES_EPO_WW_ARTWORK_EN_2000x3000_5CKC3S000002U6.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/gb/movie/michael-2026/id1891848932?uo=2"
+          "title": "Heart of the Beast",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/gb/movie/heart-of-the-beast/id6812460052?uo=2"
         },
         {
           "title": "The Invite",
@@ -962,10 +952,10 @@
           "link": "https://itunes.apple.com/gb/movie/the-invite/id6783728243?uo=2"
         },
         {
-          "title": "Verity",
-          "artist": "Michael Showalter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/gb/movie/verity/id6808034868?uo=2"
+          "title": "The Social Reckoning",
+          "artist": "Aaron Sorkin",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/ed/74/6aed74f4-b981-5712-f0df-b281a027e894/DP_10637917_SocialReckoningThe_2026_IT_AM_2000x3000_Poster_UK.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/gb/movie/the-social-reckoning/id6817542115?uo=2"
         }
       ],
       "books": [
@@ -1018,19 +1008,19 @@
       "radioName": "FIP Radio Paris",
       "articles": [
         {
-          "title": "Jean Gabin, résistant durant la Seconde Guerre mondiale, honoré par la Marine française",
-          "link": "https://www.franceinfo.fr/societe/seconde-guerre-mondiale/jean-gabin-resistant-durant-la-seconde-guerre-mondiale-honore-par-la-marine-francaise_8294150.html#xtor=RSS-3-%5Bculture%5D",
-          "desc": "À Royan, une flottille de réserve de la Marine nationale a pris le nom de Jean Moncorgé, le patronyme officiel de Jean Gabin, ce samedi 21 novembre. L'acteur fut également un fusilier marin et un libérateur, un engagement qui l’emmena jusqu’au nid d’aigle de Berchtesgaden d’Adolf..."
+          "title": "Marie-Antoinette : comment la reine la plus controversée de France est devenue une icône pop",
+          "link": "https://www.franceinfo.fr/culture/patrimoine/histoire/marie-antoinette-comment-la-reine-la-plus-controversee-de-france-est-devenue-une-icone-pop_8305143.html#xtor=RSS-3-%5Bculture%5D",
+          "desc": "Plus de deux siècles après sa mort, Marie-Antoinette fascine toujours. À Versailles, son image se décline partout dans les boutiques, tandis que le cinéma, la musique et la mode continuent de s’emparer de cette reine controversée, devenue une véritable icône pop...."
         },
         {
-          "title": "TeddyBear chante les médicaments qui aident à vivre",
-          "link": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/teddybear-chante-les-medicaments-qui-aident-a-vivre_8271701.html#xtor=RSS-3-%5Bculture%5D",
-          "desc": "Dans \"Les Monstres\", un titre de son premier album, qui vient de sortir, le chanteur belge évoque les pilules et cachets qui aident à affronter les peurs et les angoisses de chacun. Il ajoute à une tradition abondante......"
+          "title": "Enriqué : \"J'ai été zappé pour une petite polémique stupide\"",
+          "link": "https://www.franceinfo.fr/culture/musique/enrique-j-ai-ete-zappe-pour-une-petite-polemique-stupide_8300073.html#xtor=RSS-3-%5Bculture%5D",
+          "desc": "🎶 📺 Il y a 48 ans, le dessin animé japonais Goldorak débarquait à la télévision française. Le chanteur Enriqué, premier interprète des génériques en France, revient sur la polémique qui l’a empêché de sortir son disque Goldorak en 1978…..."
         },
         {
-          "title": "Écosse : un Français qui voulait s'assoir sur une relique royale ancestrale exposée à Perth plaide coupable pour des faits de dégradation volontaire",
-          "link": "https://www.franceinfo.fr/culture/patrimoine/ecosse-un-francais-qui-voulait-s-assoir-sur-une-relique-royale-ancestrale-exposee-a-perth-plaide-coupable-pour-des-faits-de-degradation-volontaire_8293961.html#xtor=RSS-3-%5Bculture%5D",
-          "desc": "En 2025, cet homme de 36 ans avait attaqué à coups de marteau une vitrine contenant la \"Pierre du Destin\", un bloc de grès utilisé lors du couronnement des rois en Écosse. Il sera fixé sur son sort le 6 janvier...."
+          "title": "Pomme chante à son tour ses 30 ans",
+          "link": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/pomme-chante-a-son-tour-ses-30-ans_8281868.html#xtor=RSS-3-%5Bculture%5D",
+          "desc": "La tradition est fournie depuis quelques générations : voici maintenant Pomme qui atteint l'âge auquel on ne peut plus nier être un adulte. Retour sur quelques souvenirs de trentièmes anniversaires...."
         }
       ],
       "songs": [
@@ -1053,24 +1043,36 @@
           "link": "https://music.apple.com/fr/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
         },
         {
-          "title": "Les antisémites",
-          "artist": "Pierre Perret",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/96/f6/e896f64b-bffb-55dd-9ff7-cc994931c835/26UM1IM01969.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/fr/album/les-antis%C3%A9mites/6826023402?i=6826023784&uo=2"
+          "title": "BAD TIMES",
+          "artist": "Imael Angel & Cali Bee",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/48/e5/0848e51a-c14d-1d5f-494e-871b561ed0f4/26UM1IM27351.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/fr/album/bad-times/6824538587?i=6824538714&uo=2"
         },
         {
-          "title": "Rise Slow",
-          "artist": "Kimo Sounds",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/170x170bb.png",
-          "link": "https://music.apple.com/fr/album/rise-slow/6789752111?i=6789752112&uo=2"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+          "link": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2"
         }
       ],
       "movies": [
+        {
+          "title": "Spider-Man: Brand New Day",
+          "artist": "Destin Daniel Cretton",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
+          "link": "https://itunes.apple.com/fr/movie/spider-man-brand-new-day/id6793590242?uo=2"
+        },
         {
           "title": "L'Odyssée",
           "artist": "Christopher Nolan",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/83/1a/38/831a3865-ef56-c33b-ffc5-39e9474e0d8a/tns.kkvcssah.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/fr/movie/lodyss%C3%A9e/id6822007631?uo=2"
+        },
+        {
+          "title": "De la Comédie-française",
+          "artist": "Unknown",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/45/9a/6a459a3d-3243-0dc9-3152-5ead770ce737/651362-artwork-1.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/fr/movie/de-la-com%C3%A9die-fran%C3%A7aise/id6823298448?uo=2"
         },
         {
           "title": "La bataille de Gaulle - partie 2 : j'écris ton nom",
@@ -1083,18 +1085,6 @@
           "artist": "Antonin Baudry",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/82/f7/98/82f79890-816e-7bfd-ff7b-ea91382044fc/VOD-LA-BATAILLE-DE-GAULLE-1-L_U0027AGE-DE-FER-2000X3000-v4.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/fr/movie/la-bataille-de-gaulle-partie-1-l%C3%A2ge-de-fer/id1896821963?uo=2"
-        },
-        {
-          "title": "De la Comédie-française",
-          "artist": "Unknown",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/45/9a/6a459a3d-3243-0dc9-3152-5ead770ce737/651362-artwork-1.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/fr/movie/de-la-com%C3%A9die-fran%C3%A7aise/id6823298448?uo=2"
-        },
-        {
-          "title": "Dune : Deuxième Partie",
-          "artist": "Denis Villeneuve",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/62/22/cd/6222cdcf-4d17-6176-4596-5fe8d07d7ebd/adbd930a-e8bd-4202-993c-e312ea78b57d_DUNE_PART2_STD_APO_V_DD_KA_TT_2000x3000_300dpi_FR-srgb.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/fr/movie/dune-deuxi%C3%A8me-partie/id1725365997?uo=2"
         }
       ],
       "books": [
@@ -1147,19 +1137,19 @@
       "radioName": "Rai Radio 3 Classica",
       "articles": [
         {
-          "title": "A Pupi Avati il \"premio humanitas - custode della memoria\"",
-          "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/21/a-pupi-avati-il-premio-humanitas-custode-della-memoria_43558768-9e47-4430-97de-546d03746645.html",
-          "desc": "Venerdì 11 dicembre a Castel Gandolfo l'omaggio dell'Hallelujah Film Festival..."
+          "title": "David Koma lascia la direzione creativa di Blumarine",
+          "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/11/28/david-koma-lascia-la-direzione-creativa-di-blumarine_0ae3dba5-3368-478f-bb26-917416397fa9.html",
+          "desc": "Decisione presa con l'azienda per dedicarsi al marchio omonimo..."
         },
         {
-          "title": "Addio a Paolo Bulgari, il \"Re\" dell'alta gioielleria",
-          "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/11/21/addio-a-paolo-bulgari-il-re-dellalta-gioielleria_93a94201-3355-4917-ba26-e518e1ba8abf.html",
-          "desc": "L'omaggio di Arnault, artefice chiave del successo del marchio..."
+          "title": "A Roberto Colonnelli il premio letterario Melina Doti",
+          "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_7beda5dc-6a3e-4dbb-93f2-a04881c1a42c.html",
+          "desc": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione..."
         },
         {
-          "title": "George Michael, la voce dell'anima tra successi, lutti e generosità segreta in un libro",
-          "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/21/george-michael-la-voce-dellanima-tra-successi-lutti-e-generosita-segreta-in-un-libro_921e76be-551e-486e-84b0-3d26c76a4e3d.html",
-          "desc": "Il testo di Gabriele Antonucci a dieci anni dalla morte, con un ricordo di Andrew Ridgeley..."
+          "title": "A Roberto Colonnelli il premio letterario Melina Doti",
+          "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_630db95f-0b05-4336-ba62-926df0d4d5b1.html",
+          "desc": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione..."
         }
       ],
       "songs": [
@@ -1170,28 +1160,28 @@
           "link": "https://music.apple.com/it/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
         },
         {
-          "title": "Vivian",
-          "artist": "Alex Fontana",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/a3/78/6ea37862-9947-8648-5c63-3b1c9fb5a1d5/1200220505357.jpg/170x170bb.png",
-          "link": "https://music.apple.com/it/album/vivian/6835700824?i=6835700827&uo=2"
-        },
-        {
-          "title": "Le_Ali",
-          "artist": "Max Pezzali",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/14/d8/d514d882-3d4a-03eb-fe79-43f95c9d9d02/1200220194940.jpg/170x170bb.png",
-          "link": "https://music.apple.com/it/album/le-ali/6815304826?i=6815304829&uo=2"
-        },
-        {
           "title": "Eri solo da incontrare",
           "artist": "Alfa",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/db/10/79db10bf-8be8-36ca-210d-c0999234776a/8057715138025.jpg/170x170bb.png",
           "link": "https://music.apple.com/it/album/eri-solo-da-incontrare/6820638645?i=6820638803&uo=2"
         },
         {
-          "title": "Believe Me",
-          "artist": "Teo Bok",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/71/8b/59718b5d-8f2c-92a6-f7ba-6fd7a5447c48/1200220505470.jpg/170x170bb.png",
-          "link": "https://music.apple.com/it/album/believe-me/6835700798?i=6835701043&uo=2"
+          "title": "BAD TIMES",
+          "artist": "Imael Angel & Cali Bee",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/48/e5/0848e51a-c14d-1d5f-494e-871b561ed0f4/26UM1IM27351.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/it/album/bad-times/6824538587?i=6824538714&uo=2"
+        },
+        {
+          "title": "Nella Borsa Di Anna",
+          "artist": "Pinguini Tattici Nucleari",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/a0/cf/13a0cf3a-1d81-8b9c-0019-f3f302699034/196874869017.jpg/170x170bb.png",
+          "link": "https://music.apple.com/it/album/nella-borsa-di-anna/6821912847?i=6821912849&uo=2"
+        },
+        {
+          "title": "Vivian",
+          "artist": "Alex Fontana",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/a3/78/6ea37862-9947-8648-5c63-3b1c9fb5a1d5/1200220505357.jpg/170x170bb.png",
+          "link": "https://music.apple.com/it/album/vivian/6835700824?i=6835700827&uo=2"
         }
       ],
       "movies": [
@@ -1208,22 +1198,22 @@
           "link": "https://itunes.apple.com/it/movie/heart-of-the-beast-nel-profondo-selvaggio/id6812461788?uo=2"
         },
         {
+          "title": "Mutiny: Inverti la rotta",
+          "artist": "Jean-François Richet",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/12/a1/d1/12a1d1f1-5e73-d579-b2e8-71285ffb7d20/WW.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/it/movie/mutiny-inverti-la-rotta/id6830210963?uo=2"
+        },
+        {
           "title": "Spider-Man: Brand New Day",
           "artist": "Destin Daniel Cretton",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
           "link": "https://itunes.apple.com/it/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "Hokum",
-          "artist": "Damian McCarthy",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e9/7d/2b/e97d2b10-e39a-add3-8a0a-bd990fd5e963/WW.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/it/movie/hokum/id6825806662?uo=2"
-        },
-        {
-          "title": "Verity",
-          "artist": "Michael Showalter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/it/movie/verity/id6808034868?uo=2"
+          "title": "The Social: Il prezzo della verità",
+          "artist": "Aaron Sorkin",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d4/52/04/d45204c9-4161-17a1-2037-500cf0ab2c9c/SPE_SOCIAL_RECKONING_THE_TH_IT_ARTWORK_IT-IT_2000x3000_3U6QFC0000107L.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/it/movie/the-social-il-prezzo-della-verit%C3%A0/id6817542115?uo=2"
         }
       ],
       "books": [
@@ -1283,34 +1273,34 @@
       ],
       "songs": [
         {
+          "title": "Erika (Auf der Heide)",
+          "artist": "Heino",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/2d/b3/0d2db3d6-75af-3a03-7d53-cf232d8662e5/cover_4062851380683.jpg/170x170bb.png",
+          "link": "https://music.apple.com/de/album/erika-auf-der-heide/6835839220?i=6835839222&uo=2"
+        },
+        {
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+        },
+        {
           "title": "WAS HAST DU MIT MIR GEMACHT",
           "artist": "Helene Fischer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/06/cb/a206cbe6-dc24-51d8-cee1-595e1404e0c6/26UM1IM36082.rgb.jpg/170x170bb.png",
           "link": "https://music.apple.com/de/album/was-hast-du-mit-mir-gemacht/6824513570?i=6824513842&uo=2"
         },
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/de/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+          "title": "Lauter",
+          "artist": "MAINVIBE",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/56/ca/b056ca83-54ad-0e13-6578-bed203525918/artwork.jpg/170x170bb.png",
+          "link": "https://music.apple.com/de/album/lauter/6833061841?i=6833061842&uo=2"
         },
         {
-          "title": "FLÜGEL",
-          "artist": "Sido",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/e4/d9/d3e4d9c4-5a97-bf68-89e1-3e617a4b1d5e/26UM1IM27856.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/de/album/fl%C3%BCgel/6818133439?i=6818133454&uo=2"
-        },
-        {
-          "title": "Movin' To The Sun",
-          "artist": "HUGEL, Imael Angel & Ultra Naté",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
-          "link": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
-        },
-        {
-          "title": "Rise Slow",
-          "artist": "Kimo Sounds",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/170x170bb.png",
-          "link": "https://music.apple.com/de/album/rise-slow/6789752111?i=6789752112&uo=2"
+          "title": "Walzer",
+          "artist": "Provinz",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/14/33/c81433cb-9760-8e56-ae53-41de445c2c2a/5021732485519.jpg/170x170bb.png",
+          "link": "https://music.apple.com/de/album/walzer/1767358366?i=1767358732&uo=2"
         }
       ],
       "movies": [
@@ -1321,28 +1311,28 @@
           "link": "https://itunes.apple.com/de/movie/die-odyssee/id6822007631?uo=2"
         },
         {
+          "title": "Resident Evil",
+          "artist": "Zach Cregger",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/12/ba/76/12ba7604-9bc1-d25b-07c8-5add7e9e4563/Resident_Evil_iTunes_mCF_2000x3000.png/115x170bb.png",
+          "link": "https://itunes.apple.com/de/movie/resident-evil/id6812643834?uo=2"
+        },
+        {
+          "title": "Mutiny",
+          "artist": "Jean-François Richet",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f5/bf/c0/f5bfc0b6-b1cc-43bb-8439-7c18c2ab82c1/LEONINE_MUTINY.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/de/movie/mutiny/id6793977855?uo=2"
+        },
+        {
           "title": "Spider-Man: Brand New Day",
           "artist": "Destin Daniel Cretton",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
           "link": "https://itunes.apple.com/de/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "Paris Murder Mystery",
-          "artist": "Rebecca Zlotowski",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c3/e5/b8/c3e5b854-90de-6d7e-ef22-f395cf038a3a/DE_027480.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/de/movie/paris-murder-mystery/id1887871263?uo=2"
-        },
-        {
-          "title": "Eiserne Wildnis: Heart Of The Beast",
-          "artist": "David Ayer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ae/50/d6/ae50d657-1d69-1b19-9dab-cfaa1ded463f/Heart_of_the_Beast_DE_2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/de/movie/eiserne-wildnis-heart-of-the-beast/id6812466389?uo=2"
-        },
-        {
-          "title": "Die Tribute von Panem - The Hunger Games",
-          "artist": "Gary Ross",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video60/v4/32/94/4a/32944a37-fad0-7c3d-651e-c4062220960b/pr_source.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/de/movie/die-tribute-von-panem-the-hunger-games/id543799825?uo=2"
+          "title": "The End of Oak Street",
+          "artist": "David Robert Mitchell",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/115x170bb.png",
+          "link": "https://itunes.apple.com/de/movie/the-end-of-oak-street/id6788867495?uo=2"
         }
       ],
       "books": [
@@ -1395,51 +1385,51 @@
       "radioName": "Antena 1 Lisboa",
       "articles": [
         {
-          "title": "\"Virgem Fandango\" vence Prémio Cidade de Coimbra nos Caminhos do Cinema Português",
-          "link": "https://www.rtp.pt/noticias/cultura/virgem-fandango-vence-premio-cidade-de-coimbra-nos-caminhos-do-cinema-portugues_n1780817",
-          "desc": "O filme &quot;Virgem Fandango&quot;, de Marcy Page, venceu o Grande Prémio Cidade de Coimbra, na 32.ª edição dos Caminhos do Cinema Português, arrecadando ainda mais dois títulos de Melhor Banda Sonora e Melhor Animação...."
+          "title": "Plutónio marca segunda data em Alvalade",
+          "link": "https://www.rtp.pt/noticias/cultura/plutonio-marca-segunda-data-em-alvalade_v1782292",
+          "desc": "Depois de esgotar o concerto no Estádio José de Alvalade, Plutónio acaba de anunciar uma segunda data. Os espetáculos chegam na sequência do lançamento do quinto álbum do rapper...."
         },
         {
-          "title": "Évora, o lugar onde (de)Vagar se faz cultura",
-          "link": "https://www.rtp.pt/noticias/pais/evora-o-lugar-onde-devagar-se-faz-cultura_es1780506",
-          "desc": "Marina Abramovic, Romeo Castellucci, Anne Teresa De Keersmaeker e Marlene Monteiro Freitas estão entre os nomes de uma programação que reúne artistas de 40 países, 145 estreias mundiais e 6375 sessões públicas. De fevereiro a dezembro, Évora e o Alentejo transformam-se num palco ..."
+          "title": "Plutonio com novo concerto em Alvalade após esgotarem bilhetes para o primeiro",
+          "link": "https://www.rtp.pt/noticias/cultura/plutonio-com-novo-concerto-em-alvalade-apos-esgotarem-bilhetes-para-o-primeiro_n1782239",
+          "desc": "O `rapper` Plutonio anunciou hoje um segundo concerto no Estádio José Alvalade, em Lisboa, em junho, depois de os bilhetes para a primeira data terem esgotado...."
         },
         {
-          "title": "Filme animação português \"Viana A Lenda dos Corações de Ouro\" tem como cenário a cidade de Viana Castelo",
-          "link": "https://www.rtp.pt/noticias/cultura/filme-animacao-portugues-viana-a-lenda-dos-coracoes-de-ouro-tem-como-cenario-a-cidade-de-viana-castelo_n1780663",
-          "desc": "O filme animação português &quot;Viana A Lenda dos Corações de Ouro&quot;  é uma da maiores produções portuguesas de animação, está ao nível das produções internacionais dos grandes estúdios de animação...."
+          "title": "\"O Irmão Mais Velho\". Sérgio Godinho na Meo Arena com vários convidados",
+          "link": "https://www.rtp.pt/noticias/cultura/o-irmao-mais-velho-sergio-godinho-na-meo-arena-com-varios-convidados_v1782253",
+          "desc": "Aos 82 anos, Sérgio Godinho vai subir pela primeira vez ao palco da MEO Arena. E não vai sozinho: levará consigo algumas das maiores vozes da música portuguesa...."
         }
       ],
       "songs": [
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/pt/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+          "title": "BbY WOW",
+          "artist": "KAROL G, Judeline & rusowsky",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/pt/album/bby-wow/6796864741?i=6796864754&uo=2"
         },
         {
-          "title": "Rise Slow",
-          "artist": "Kimo Sounds",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/170x170bb.png",
-          "link": "https://music.apple.com/pt/album/rise-slow/6789752111?i=6789752112&uo=2"
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/pt/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
         },
         {
-          "title": "Innerbloom XI",
-          "artist": "RÜFÜS DU SOL & Hans Zimmer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/da/b1/8bdab1cd-6a8a-9058-eaf8-d4cc46226dde/054391208538.jpg/170x170bb.png",
-          "link": "https://music.apple.com/pt/album/innerbloom-xi/6829087200?i=6829087201&uo=2"
+          "title": "Wonderwall",
+          "artist": "Oasis",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/04/92/e0/0492e08b-cbcc-9969-9ad6-8f5a0888068c/5051961007107.jpg/170x170bb.png",
+          "link": "https://music.apple.com/pt/album/wonderwall/1517447039?i=1517447333&uo=2"
         },
         {
-          "title": "Breakaway",
-          "artist": "Kelly Clarkson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/170x170bb.png",
-          "link": "https://music.apple.com/pt/album/breakaway/275765354?i=275765378&uo=2"
+          "title": "Sagitário",
+          "artist": "Plutónio",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/4a/bb/c34abba0-7871-267d-b584-9375510945eb/196874900376.jpg/170x170bb.png",
+          "link": "https://music.apple.com/pt/album/sagit%C3%A1rio/6823691673?i=6823691904&uo=2"
         },
         {
-          "title": "Movin' To The Sun",
-          "artist": "HUGEL, Imael Angel & Ultra Naté",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/10/b4/8610b422-9eaf-dccc-bb90-68751386deeb/1134279.jpg/170x170bb.png",
-          "link": "https://music.apple.com/pt/album/movin-to-the-sun/6778877191?i=6778877440&uo=2"
+          "title": "Vida Loka",
+          "artist": "Plutónio",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/4a/bb/c34abba0-7871-267d-b584-9375510945eb/196874900376.jpg/170x170bb.png",
+          "link": "https://music.apple.com/pt/album/vida-loka/6823691673?i=6823691901&uo=2"
         }
       ],
       "movies": [
@@ -1456,16 +1446,16 @@
           "link": "https://itunes.apple.com/pt/movie/heart-of-the-beast-her%C3%B3is-insepar%C3%A1veis/id6812460052?uo=2"
         },
         {
+          "title": "O Veredito Social",
+          "artist": "Aaron Sorkin",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ce/5b/ed/ce5bed89-e0dd-df33-cf7c-5d2556c57402/SPE_SOCIAL_RECKONING_THE_TH_PT_ARTWORK_PT-PT_2000x3000_3U6QFC000010XH.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/pt/movie/o-veredito-social/id6817542115?uo=2"
+        },
+        {
           "title": "Homem-Aranha: Um Novo Dia",
           "artist": "Destin Daniel Cretton",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/de/af/88/deaf8830-f8e2-a836-8680-34227c051100/DP_10518800_SpiderManBrandNewDay_2026_IT_AM_2000x3000_Poster_POR.png/115x170bb.png",
           "link": "https://itunes.apple.com/pt/movie/homem-aranha-um-novo-dia/id6793590242?uo=2"
-        },
-        {
-          "title": "Verity",
-          "artist": "Michael Showalter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/pt/movie/verity/id6808034868?uo=2"
         },
         {
           "title": "Hunger Games: Mockingjay Part 1",
@@ -1524,33 +1514,27 @@
       "radioName": "Retro City Pop Tokyo",
       "articles": [
         {
-          "title": " As Trump basks in summit pomp, China’s Xi strengthens his hand ",
-          "link": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/politics/trump-china-xi-strength-analysis/",
-          "desc": "Xi emerged from a global gathering in China as a statesman who can keep a fragile trade truce with the U.S. in a holding pattern — where he likes it...."
+          "title": " Ilia Malinin overcomes dizziness to skate to victory at NHK Trophy ",
+          "link": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/ilia-malinin-nhk-trophy/",
+          "desc": "South Korea's Shin Ji-a won the women's singles title, dropping overnight leader Mone Chiba into second place...."
         },
         {
-          "title": " ‘Armored Trooper VOTOMS: Die Graue Hexe’: Sci-fi franchise gets a stylish reboot ",
-          "link": "https://www.japantimes.co.jp/culture/2026/11/22/film/armored-trooper-votoms-die-graue-hexe/",
-          "desc": "Mamoru Oshii, director of \"Ghost in the Shell,\" dazzles and delights with his first animated film since 2008...."
+          "title": " Iran used Starlink in attacks on U.S. forces, report says ",
+          "link": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+          "desc": "SpaceX CEO Elon Musk became enraged upon learning of two unauthorized uses of Starlink...."
         },
         {
-          "title": " A sweet, rolled omelet worthy of a samurai warlord ",
-          "link": "https://www.japantimes.co.jp/life/2026/11/22/food-drink/washoku-essentials-datemaki-sweet-omelet-osechi-new-year/",
-          "desc": "\"Datemaki\" omelets are a traditional feature of multicourse osechi ryōri new-year cuisine...."
+          "title": " Earthquake and multiple aftershocks rattle Los Angeles ",
+          "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+          "desc": "The quake triggered car alarms, shattered windows at the airport and sent smoke billowing from a refinery as automated safety procedures activated...."
         }
       ],
       "songs": [
         {
-          "title": "夜と青",
-          "artist": "supercell",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/5b/14/f25b14d9-642b-de9e-d102-4e46b564cffc/4547366865370.jpg/170x170bb.png",
-          "link": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%A8%E9%9D%92/6836142603?i=6836142604&uo=2"
-        },
-        {
-          "title": "YUME",
-          "artist": "Alan Walker, Raul",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/3c/f8/443cf858-c712-0597-fe8a-272e3e79bb5a/ANTCD-A0000021669.jpg/170x170bb.png",
-          "link": "https://music.apple.com/jp/album/yume/6833057260?i=6833057262&uo=2"
+          "title": "Closer",
+          "artist": "SixTONES",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/87/90/9887902a-3e2b-9378-f174-774627ab9db7/4547366871333.jpg/170x170bb.png",
+          "link": "https://music.apple.com/jp/album/closer/6837295976?i=6837295978&uo=2"
         },
         {
           "title": "神々の襷(たすき)",
@@ -1559,16 +1543,22 @@
           "link": "https://music.apple.com/jp/album/%E7%A5%9E%E3%80%85%E3%81%AE%E8%A5%B7-%E3%81%9F%E3%81%99%E3%81%8D/6831421655?i=6831421656&uo=2"
         },
         {
-          "title": "GiiiRIP",
-          "artist": "BIGBANG",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/0c/aa/2b0caa86-1fe7-6987-fa74-e7b410b2c25f/ANTCD-A0000021761.jpg/170x170bb.png",
-          "link": "https://music.apple.com/jp/album/giiirip/6835788955?i=6835789167&uo=2"
+          "title": "Intentions",
+          "artist": "宇多田ヒカル",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/b2/1b/b4b21bae-36d7-642d-848a-e62e9d1609d0/4547366862591.jpg/170x170bb.png",
+          "link": "https://music.apple.com/jp/album/intentions/6823148837?i=6823148846&uo=2"
         },
         {
-          "title": "STAR feat. アイナ・ジ・エンド, AKLO",
-          "artist": "ZORN",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/f3/51/0df35199-17a3-00cb-236f-87a22cbfdd84/4500000096684.jpg/170x170bb.png",
-          "link": "https://music.apple.com/jp/album/star-feat-%E3%82%A2%E3%82%A4%E3%83%8A-%E3%82%B8-%E3%82%A8%E3%83%B3%E3%83%89-aklo/6832934654?i=6832934655&uo=2"
+          "title": "本当のことを言うと",
+          "artist": "timelesz",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/61/ef/d561ef45-6d60-ddcb-fcf1-0c4185e6836b/26UM1IM34019.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/jp/album/%E6%9C%AC%E5%BD%93%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E8%A8%80%E3%81%86%E3%81%A8/6831456884?i=6831456885&uo=2"
+        },
+        {
+          "title": "夜と青",
+          "artist": "supercell",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/5b/14/f25b14d9-642b-de9e-d102-4e46b564cffc/4547366865370.jpg/170x170bb.png",
+          "link": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%A8%E9%9D%92/6836142603?i=6836142604&uo=2"
         }
       ],
       "movies": [
@@ -1579,10 +1569,16 @@
           "link": "https://itunes.apple.com/jp/movie/%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC%E3%83%9E%E3%83%B3-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89-%E3%83%8B%E3%83%A5%E3%83%BC-%E3%83%87%E3%82%A4-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id6793590242?uo=2"
         },
         {
-          "title": "スクリーム７ (字幕/吹替)",
-          "artist": "Kevin Williamson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e2/ca/37/e2ca37e7-2e88-f33c-35ad-a7f5fcb69e0f/Scream7_JP_2000x3000-srgb.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/jp/movie/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%EF%BC%97-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id1874255137?uo=2"
+          "title": "オークストリートの異変 (字幕/吹替)",
+          "artist": "David Robert Mitchell",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8c/40/1b/8c401b6d-32ad-8a42-a821-61a98f86b145/Re_End_of_Oak_Street_iTunes_poster.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/jp/movie/%E3%82%AA%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%81%AE%E7%95%B0%E5%A4%89-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id6788867495?uo=2"
+        },
+        {
+          "title": "トイ・ストーリー5 (字幕/吹替)",
+          "artist": "Andrew Stanton",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/db/b9/84/dbb98481-714a-c379-db1e-da6309d86c8f/DIS_TOY_STORY_5_TH_JP_ITUNES-JP-EXC_JP_ARTWORK_JA-JP_2000x3000_5H9HF800000WNG.lsr/115x170bb.png",
+          "link": "https://itunes.apple.com/jp/movie/%E3%83%88%E3%82%A4-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC5-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id6808889198?uo=2"
         },
         {
           "title": "ハート・オブ・ ビースト (字幕版)",
@@ -1591,16 +1587,10 @@
           "link": "https://itunes.apple.com/jp/movie/%E3%83%8F%E3%83%BC%E3%83%88-%E3%82%AA%E3%83%96-%E3%83%93%E3%83%BC%E3%82%B9%E3%83%88-%E5%AD%97%E5%B9%95%E7%89%88/id6812460052?uo=2"
         },
         {
-          "title": "カジノ・ロワイヤル (字幕/吹替)",
-          "artist": "Martin Campbell",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/ae/ca/8c/aeca8c29-44fb-44ca-5298-904ab7783f9e/pr_source.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/jp/movie/%E3%82%AB%E3%82%B8%E3%83%8E-%E3%83%AD%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AB-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id561902712?uo=2"
-        },
-        {
-          "title": "ゴーストバスターズ (字幕/吹替)",
-          "artist": "Unknown",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video60/v4/4e/80/68/4e806835-ab66-8aa1-8679-b97c82528396/pr_source.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/jp/movie/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id397579652?uo=2"
+          "title": "グランド・イリュージョン/ダイヤモンド・ミッション (字幕/吹替)",
+          "artist": "ルーベン・フライシャー",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4e/d9/65/4ed96568-406c-2ac9-7ef1-4bbff31bb776/7173001.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/jp/movie/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89-%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89-%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-%E5%AD%97%E5%B9%95-%E5%90%B9%E6%9B%BF/id6824884478?uo=2"
         }
       ],
       "books": [
@@ -1668,34 +1658,34 @@
       ],
       "movies": [
         {
+          "title": "듄",
+          "artist": "Denis Villeneuve",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ec/6f/f8/ec6ff8c9-4750-8089-20c0-040d5d2edcca/pr_source.lsr/115x170bb.png",
+          "link": "https://itunes.apple.com/kr/movie/%EB%93%84/id1585877256?uo=2"
+        },
+        {
+          "title": "하트 오브 비스트",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/40/6f/b5/406fb51b-665b-d561-b9d1-d0ae3f61a632/Heart_of_the_Beast_KR_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/kr/movie/%ED%95%98%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B9%84%EC%8A%A4%ED%8A%B8/id6812460052?uo=2"
+        },
+        {
+          "title": "프로젝트 헤일메리",
+          "artist": "Phil Lord & Christopher Miller",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0f/18/97/0f189734-c813-5704-2fa7-53afef4c968f/2000x3000_ProjectHailMary_INTL_ko-KR.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/kr/movie/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%97%A4%EC%9D%BC%EB%A9%94%EB%A6%AC/id1880810604?uo=2"
+        },
+        {
+          "title": "호프",
+          "artist": "나홍진",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/97/f5/99/97f599b2-47aa-427a-e81e-0cf72b38700a/megabox20260715_mainposter.png/115x170bb.png",
+          "link": "https://itunes.apple.com/kr/movie/%ED%98%B8%ED%94%84/id6820212719?uo=2"
+        },
+        {
           "title": "디스클로저 데이",
           "artist": "Steven Spielberg",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e3/20/26/e3202624-4e50-39de-23bb-ed6c9db75f16/UNI_DISCLOSURE_DAY_TH_ITUNES_KR_ARTWORK_KO_2000x3000_5F1LFI00001DSA.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/kr/movie/%EB%94%94%EC%8A%A4%ED%81%B4%EB%A1%9C%EC%A0%80-%EB%8D%B0%EC%9D%B4/id1896826363?uo=2"
-        },
-        {
-          "title": "호빗: 다섯 군대 전투 (확장판)",
-          "artist": "Peter Jackson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/29/be/04/29be04fc-1353-f00e-9885-d226d5ffcf9d/Hobbit_BOFA_EE__V_DD_KA_TT_CVRART_2000x3000_300dpi_KR.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/kr/movie/%ED%98%B8%EB%B9%97-%EB%8B%A4%EC%84%AF-%EA%B5%B0%EB%8C%80-%EC%A0%84%ED%88%AC-%ED%99%95%EC%9E%A5%ED%8C%90/id1035079988?uo=2"
-        },
-        {
-          "title": "호빗: 스마우그의 폐허 (확장판)",
-          "artist": "Peter Jackson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/d9/cf/a9/d9cfa95c-67c0-4bac-8516-96d97462f97c/Hobbit_DOS_EE__V_DD_KA_TT_CVRART_2000x3000_300dpi_KR.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/kr/movie/%ED%98%B8%EB%B9%97-%EC%8A%A4%EB%A7%88%EC%9A%B0%EA%B7%B8%EC%9D%98-%ED%8F%90%ED%97%88-%ED%99%95%EC%9E%A5%ED%8C%90/id907987873?uo=2"
-        },
-        {
-          "title": "호빗: 뜻밖의 여정 (확장판)",
-          "artist": "Peter Jackson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/af/29/4c/af294c53-d4cd-2fa6-fbe2-bf535f27cea4/Hobbit_AUJ_EE__V_DD_KA_TT_CVRART_2000x3000_300dpi_KR.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/kr/movie/%ED%98%B8%EB%B9%97-%EB%9C%BB%EB%B0%96%EC%9D%98-%EC%97%AC%EC%A0%95-%ED%99%95%EC%9E%A5%ED%8C%90/id709398213?uo=2"
-        },
-        {
-          "title": "반지의 제왕: 반지 원정대(확장판)",
-          "artist": "Peter Jackson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/c1/5d/82/c15d82b2-2976-e40e-7271-9cc641b084c6/LOTR_FOTR_EE__V_DD_KA_TT_CVRART_2000x3000_300dpi_KR.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/kr/movie/%EB%B0%98%EC%A7%80%EC%9D%98-%EC%A0%9C%EC%99%95-%EB%B0%98%EC%A7%80-%EC%9B%90%EC%A0%95%EB%8C%80-%ED%99%95%EC%9E%A5%ED%8C%90/id430796548?uo=2"
         }
       ],
       "books": [
@@ -1748,28 +1738,22 @@
       "radioName": "Radio City Hindi",
       "articles": [
         {
-          "title": "‘Godzilla Minus Zero’ movie review: A stupendous Second Coming for the greatest to ever do it",
-          "link": "https://www.thehindu.com/entertainment/movies/godzilla-minus-zero-movie-review-takashi-yamazaki-ghidorah-kaiju/article71729196.ece",
-          "desc": "Takashi Yamazaki’s earth-shattering sequel doubles the nuclear reckoning and gives it straight back to Oppenheimer, wrapped in godlike spectacle and searing anti-imperial commentary..."
+          "title": "How a Grammy-winning American choir took Annamacharya’s ‘Brahmam Okate’ to the world",
+          "link": "https://www.thehindu.com/entertainment/music/how-a-grammy-winning-american-choir-took-annamacharyas-brahmam-okate-to-the-world/article71755765.ece",
+          "desc": "Chanticleer’s Indian-American tenor soloist and arranger Vineel Garisa Mahal on how ‘Brahmam Okate’ celebrates the universality of music...."
         },
         {
-          "title": "Adam Port in Kolkata: How Keinemusik’s Afro-house found its rhythm in the city",
-          "link": "https://www.thehindu.com/entertainment/music/adam-port-in-kolkata-how-keinemusiks-afro-house-found-its-rhythm-in-the-city/article71710562.ece",
-          "desc": "From the anticipation surrounding ‘Se Saralina’ to a 360 degree dance floor that pulsed until 2am, the German DJ’s first Kolkata performance brought the city’s music lovers together in a shared rhythm..."
+          "title": "Bhupen Hazarika: The voice that gave philosophy a song",
+          "link": "https://www.thehindu.com/opinion/op-ed/bhupen-hazarika-the-voice-that-gave-philosophy-a-song/article71753911.ece",
+          "desc": "A hundred years after his birth, his songs remain alive not merely because of their unforgettable melodies or the extraordinary resonance of his voice, but because they continue to make us think about humanity, justice, identity, sacrifice and our responsibilities towards one ano..."
         },
         {
-          "title": "IFFI 2026 | ‘Fatherland’ producer Ewa Puszczyńska: Films may not change the world overnight, but can open minds",
-          "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-fatherland-producer-ewa-puszczynska-films-may-not-change-the-world-overnight-but-can-open-minds/article71727907.ece",
-          "desc": "The acclaimed Polish film producer was speaking at a press conference as ‘Fatherland’ opened the 57th IFFI on November 20..."
+          "title": "‘It is the veena that will receive the Sangita Kalanidhi, not me’: Jayanthi Kumaresh",
+          "link": "https://www.thehindu.com/entertainment/music/it-is-the-veena-that-will-receive-the-sangita-kalanidhi-not-me-jayanthi-kumaresh/article71753932.ece",
+          "desc": "As the first veena artiste in 34 years to receive the Sangita Kalanidhi, Jayanthi Kumaresh reflects on her musical lineage, influences and the evolving possibilities of the instrument...."
         }
       ],
       "songs": [
-        {
-          "title": "Dilruba Dilnasheen",
-          "artist": "Rito Riba & Siddhant Kaushal",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/in/album/dilruba-dilnasheen/6819312748?i=6819312875&uo=2"
-        },
         {
           "title": "SWIM",
           "artist": "BTS",
@@ -1777,22 +1761,28 @@
           "link": "https://music.apple.com/in/album/swim/1868481904?i=1868482073&uo=2"
         },
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/in/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+          "title": "Dilruba Dilnasheen",
+          "artist": "Rito Riba & Siddhant Kaushal",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/in/album/dilruba-dilnasheen/6819312748?i=6819312875&uo=2"
         },
         {
-          "title": "Iphone Ringtone Trap (Remix)",
-          "artist": "Jasser Labidi",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/58/8d/85588da7-6fd9-45e1-557a-57f713f218e3/192787331191.png/170x170bb.png",
-          "link": "https://music.apple.com/in/album/iphone-ringtone-trap-remix/1757956645?i=1757956646&uo=2"
+          "title": "Hriday Mein Jinke Sitaram",
+          "artist": "Vishal Chaturvedi",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/20/98/472098ba-3557-4af7-42c2-55df4e874fe6/8902633457058.jpg/170x170bb.png",
+          "link": "https://music.apple.com/in/album/hriday-mein-jinke-sitaram/6790094079?i=6790094313&uo=2"
         },
         {
-          "title": "Grand Theft Auto: San Andreas (Official Theme Song)",
-          "artist": "Michael Hunter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/ec/31/17ec3107-4f70-b7be-c19c-aca2ef2573d8/8720996784310.png/170x170bb.png",
-          "link": "https://music.apple.com/in/album/grand-theft-auto-san-andreas-official-theme-song/1708262967?i=1708262968&uo=2"
+          "title": "Daddy Cool - KING Version (From \"KING\")",
+          "artist": "Sachin-Jigar, Boney M., Arijit Singh, Shilpa Rao & Kumaar",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/e9/f6/16e9f6f4-72cd-8fd9-bd9c-7fed7c642f72/8903431227379_cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/in/album/daddy-cool-king-version-from-king/6840033876?i=6840033877&uo=2"
+        },
+        {
+          "title": "Sita Ram",
+          "artist": "Krishna Das",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/2d/ce/892dcef4-a5d8-c5f3-6965-caf78a58962b/s05.nkywfdzh.jpg/170x170bb.png",
+          "link": "https://music.apple.com/in/album/sita-ram/6803955?i=6803923&uo=2"
         }
       ],
       "movies": [
@@ -1803,28 +1793,28 @@
           "link": "https://itunes.apple.com/in/movie/the-odyssey-2026/id6822007631?uo=2"
         },
         {
-          "title": "Spider-Man: Brand New Day",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
-          "link": "https://itunes.apple.com/in/movie/spider-man-brand-new-day/id6793590242?uo=2"
-        },
-        {
           "title": "Heart of the Beast",
           "artist": "David Ayer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/in/movie/heart-of-the-beast/id6812460052?uo=2"
         },
         {
-          "title": "The End of Oak Street",
-          "artist": "David Robert Mitchell",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/115x170bb.png",
-          "link": "https://itunes.apple.com/in/movie/the-end-of-oak-street/id6788867495?uo=2"
+          "title": "Spider-Man: Brand New Day",
+          "artist": "Destin Daniel Cretton",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
+          "link": "https://itunes.apple.com/in/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
           "title": "Verity",
           "artist": "Michael Showalter",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/in/movie/verity/id6808034868?uo=2"
+        },
+        {
+          "title": "Street Fighter",
+          "artist": "Kitao Sakurai",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/44/a5/c744a514-30a8-12ae-44af-237b3b8da17a/Street_Fighter_EN_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/in/movie/street-fighter/id6818669731?uo=2"
         }
       ],
       "books": [
@@ -1890,16 +1880,16 @@
           "link": "https://music.apple.com/tr/album/kusura-bakma/1855504623?i=1855504629&uo=2"
         },
         {
-          "title": "SWIM",
-          "artist": "BTS",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/a2/b4/e0a2b443-7969-b57a-a591-cb6172c10aa7/198704943959_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/tr/album/swim/1868481904?i=1868482073&uo=2"
-        },
-        {
           "title": "Flower In A Hurricane [From GTAVI: Original Score]",
           "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
           "link": "https://music.apple.com/tr/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/a2/b4/e0a2b443-7969-b57a-a591-cb6172c10aa7/198704943959_Cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/tr/album/swim/1868481904?i=1868482073&uo=2"
         },
         {
           "title": "Hileli",
@@ -1908,10 +1898,10 @@
           "link": "https://music.apple.com/tr/album/hileli/1895942716?i=6764868011&uo=2"
         },
         {
-          "title": "YIN YANG",
-          "artist": "Motive",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/b9/af/a3b9af1d-b176-5364-05e1-8874bbc1a2af/0.jpg/170x170bb.png",
-          "link": "https://music.apple.com/tr/album/yin-yang/1876468076?i=1876468077&uo=2"
+          "title": "Sadece Fenerbahçe",
+          "artist": "Selim Öztürk",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/04/38/7f043853-3114-56b5-24ae-4b9ffebd0e38/artwork.jpg/170x170bb.png",
+          "link": "https://music.apple.com/tr/album/sadece-fenerbah%C3%A7e/1895586497?i=6763984774&uo=2"
         }
       ],
       "movies": [
@@ -1934,16 +1924,16 @@
           "link": "https://itunes.apple.com/tr/movie/a%C3%A7l%C4%B1k-oyunlar%C4%B1-ku%C5%9Flar%C4%B1n-ve-y%C4%B1lanlar%C4%B1n-%C5%9Fark%C4%B1s%C4%B1/id1755675218?uo=2"
         },
         {
-          "title": "The Hunger Games: Catching Fire",
-          "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b7/fa/b4/b7fab4fd-df09-ae6d-dd7e-5f09fb6449f1/9382463217168_TR.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/tr/movie/the-hunger-games-catching-fire/id741296001?uo=2"
+          "title": "Supergirl",
+          "artist": "Unknown",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/ea/a0/38eaa0b8-d5bf-1949-c3d6-18ee21f42002/Supergirl_STD_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/tr/movie/supergirl/id1896841142?uo=2"
         },
         {
-          "title": "Toy Story 5",
-          "artist": "Andrew Stanton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/08/b7/a7/08b7a70d-a50e-c2f4-2963-414d470f6bca/DIS_TOY_STORY_5_TH_ITUNES_TR_ARTWORK_TR_2000x3000_5H9HF800000X0I.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/tr/movie/toy-story-5/id6792250839?uo=2"
+          "title": "The Fall (Restored Cut)",
+          "artist": "Tarsem Singh",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/34/08/d3340855-661c-03a2-5ef9-56eafffee1d8/8696_TR.png/115x170bb.png",
+          "link": "https://itunes.apple.com/tr/movie/the-fall-restored-cut/id1779661583?uo=2"
         }
       ],
       "books": [
@@ -2003,34 +1993,34 @@
       ],
       "songs": [
         {
-          "title": "Nano",
-          "artist": "TUL8TE & Saint Levant",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/eg/album/nano/6771043145?i=6771043152&uo=2"
+          "title": "Gayebly Salam",
+          "artist": "Fairouz",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/45/7d/b6457dfa-aee1-decd-b7d4-f496cb090ec8/cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/eg/album/gayebly-salam/1428821070?i=1428832301&uo=2"
         },
         {
-          "title": "Bejeweled",
-          "artist": "Taylor Swift",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/59/4b/8b594b75-5a1a-9a39-e003-b227d09d5b37/22UM1IM07364.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/eg/album/bejeweled/1645937456?i=1645938109&uo=2"
+          "title": "EL BADLA WEL FOSTAN",
+          "artist": "abulhawa",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/64/94/07649491-540d-69de-dd7a-aa7a35c174f3/26UM1IM46185.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/eg/album/el-badla-wel-fostan/6833829338?i=6833829656&uo=2"
         },
         {
-          "title": "Fallou",
-          "artist": "Abeer Nehme",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/55/7a/9d557aab-e96e-6d23-aeab-9c0c5158a062/21UMGIM00884.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/eg/album/fallou/1551281638?i=1551281744&uo=2"
+          "title": "Ahla Rasma",
+          "artist": "Fadel Chaker",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/e5/58/fce5583c-18e9-7908-b9ec-eac41337432e/1215568.jpg/170x170bb.png",
+          "link": "https://music.apple.com/eg/album/ahla-rasma/1809403228?i=1809403229&uo=2"
         },
         {
-          "title": "I Want You (SUNOO Ver.)",
-          "artist": "ENHYPEN",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/dd/fc/99ddfc84-e7b1-965b-9170-f62a1a49a517/823375577010_Cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/eg/album/i-want-you-sunoo-ver/6835826810?i=6835826817&uo=2"
+          "title": "Ana Bakbr (feat. Sary Hany)",
+          "artist": "Cairokee",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/a0/00/7fa00086-e72c-191b-6547-e8992f774a9a/885288056853.jpg/170x170bb.png",
+          "link": "https://music.apple.com/eg/album/ana-bakbr-feat-sary-hany/6796408980?i=6796409457&uo=2"
         },
         {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/eg/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+          "title": "Wahdy",
+          "artist": "Cairokee",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/a0/00/7fa00086-e72c-191b-6547-e8992f774a9a/885288056853.jpg/170x170bb.png",
+          "link": "https://music.apple.com/eg/album/wahdy/6796408980?i=6796409454&uo=2"
         }
       ],
       "movies": [
@@ -2047,22 +2037,22 @@
           "link": "https://itunes.apple.com/eg/movie/spider-man-brand-new-day/id6815640325?uo=2"
         },
         {
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "artist": "Francis Lawrence",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3b/dc/8b/3bdc8b2d-4b22-c1bb-9e77-65f142795beb/Artwork_2000X3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/eg/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1721802678?uo=2"
-        },
-        {
           "title": "Heart of the Beast",
           "artist": "David Ayer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/44/78/5e/44785e46-ffc3-25ff-065e-dae23d0e1af8/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/eg/movie/heart-of-the-beast/id6815781125?uo=2"
         },
         {
-          "title": "Dune",
-          "artist": "Denis Villeneuve",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/115x170bb.png",
-          "link": "https://itunes.apple.com/eg/movie/dune/id1585877256?uo=2"
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "artist": "Francis Lawrence",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3b/dc/8b/3bdc8b2d-4b22-c1bb-9e77-65f142795beb/Artwork_2000X3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/eg/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1721802678?uo=2"
+        },
+        {
+          "title": "Resident Evil (2026)",
+          "artist": "Zach Cregger",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/eg/movie/resident-evil-2026/id6807575287?uo=2"
         }
       ],
       "books": [
@@ -2115,19 +2105,19 @@
       "radioName": "CapeTalk 567 AM",
       "articles": [
         {
-          "title": "BEATEN AGAIN: Ireland inflict fourth defeat of the season on one-dimensional Springboks",
-          "link": "https://www.dailymaverick.co.za/article/2026-11-21-ireland-inflict-fourth-defeat-of-the-season-on-one-dimensional-springboks/",
-          "desc": "Despite defeat, the Boks are into the Nations Championship final by virtue of the one log point they earned for losing by fewer than seven points. Ireland beat the Springboks 20-17 (halftime 17-10) in Dublin on Saturday...."
+          "title": "WAR ON DRUGS: Springboks hit by drug-testing scrutiny — despite no evidence of cheating",
+          "link": "https://www.dailymaverick.co.za/article/2026-11-29-springboks-hit-by-drug-testing-scrutiny-despite-no-evidence-of-cheating/",
+          "desc": "In the build-up to this weekend’s Nations Championship final the British press turned its gaze on rugby’s doping programme, specifically focusing on South Africa...."
         },
         {
-          "title": "THE CONVERSATION: Using honeytraps for advantage is a strategy that goes back centuries",
-          "link": "https://www.dailymaverick.co.za/article/2026-11-21-using-honeytraps-for-advantage-is-a-strategy-that-goes-back-centuries/",
-          "desc": "Ancient Chinese texts tell of women being sent to rulers to make them lose sight of threats. This makes the case of Nvidia CEO and the ‘spy’ plausible at least...."
+          "title": "PUBLIC ACCOUNTABILITY OP-ED: Cape Town’s baboons — the rising cost of deciding without independent ethical review",
+          "link": "https://www.dailymaverick.co.za/article/2026-11-28-cape-towns-baboons-the-rising-cost-of-deciding-without-independent-ethical-review/",
+          "desc": "Two weeks after the capture of the Waterfall troop, the authorities face a legal notice, two resignations from their own advisory group, and a public dispute that no further scientific study alone can end. We argue that these are the costs of having no agreed, open procedure for ..."
         },
         {
-          "title": "Neville Alexander’s legacy can’t be honoured by policing who may speak in his name",
-          "link": "https://www.dailymaverick.co.za/opinionista/2026-11-21-neville-alexanders-legacy-cant-be-honoured-by-policing-who-may-speak-in-his-name/",
-          "desc": "There was controversy when it was announced that former finance minister Trevor Manuel would deliver the annual Neville Alexander Lecture. Manuel’s pro-market policies and race-based redress was opposed to Alexander’s anti-capitalist stance. However to honour Alexander’s intellec..."
+          "title": "LOCAL ELECTIONS 2026: Mashaba’s manoeuvres win the day as ANC-ActionSA claim Gauteng, leaving DA in the cold",
+          "link": "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold/",
+          "desc": "ActionSA leader Herman Mashaba has emerged as a central figure in the coalition negotiations that have placed the ANC and ActionSA in control of Johannesburg, Ekurhuleni and Tshwane, shutting the DA out of government in all three Gauteng metros despite it emerging as the largest ..."
         }
       ],
       "songs": [
@@ -2138,28 +2128,28 @@
           "link": "https://music.apple.com/za/album/nayvees-prayer/6813137378?i=6813137805&uo=2"
         },
         {
-          "title": "Movin' To The Sun",
-          "artist": "HUGEL, Imael Angel & Ultra Naté",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
-          "link": "https://music.apple.com/za/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
+          "title": "Who Is Your God",
+          "artist": "Bismark music",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b5/31/25b5315e-4bc9-fd0a-4457-b1d7d39dd2e1/artwork.jpg/170x170bb.png",
+          "link": "https://music.apple.com/za/album/who-is-your-god/6828984581?i=6828984582&uo=2"
         },
         {
-          "title": "Ubaba wakho (feat. Naledi Aphiwe)",
-          "artist": "Mzukulu",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/57/1a/d6571a4b-a5b4-f12d-79d6-8b5923e307ec/artwork.jpg/170x170bb.png",
-          "link": "https://music.apple.com/za/album/ubaba-wakho-feat-naledi-aphiwe/6833972914?i=6833972915&uo=2"
+          "title": "Lomhlaba (feat. Nobuhle)",
+          "artist": "Kabza De Small & De Mthuda",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/c2/75/a0c275da-ae36-e8e9-4b1c-475f7064bd52/196874184431.jpg/170x170bb.png",
+          "link": "https://music.apple.com/za/album/lomhlaba-feat-nobuhle/1883062006?i=1883062012&uo=2"
         },
         {
-          "title": "Ngicheme Udede",
-          "artist": "Khuzani",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/e3/ac/50e3ac15-d63a-a97e-cd52-b2f72a592a24/26UM1IM48251.rgb.jpg/170x170bb.png",
-          "link": "https://music.apple.com/za/album/ngicheme-udede/6835446768?i=6835446777&uo=2"
+          "title": "The Ghost Rider",
+          "artist": "The Jargons & ZuluMafia",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/77/f0/7077f0cd-086c-41f7-9d2e-958ebe9d3055/cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/za/album/the-ghost-rider/6825851378?i=6825851379&uo=2"
         },
         {
-          "title": "Choosin' Texas",
-          "artist": "Ella Langley",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
-          "link": "https://music.apple.com/za/album/choosin-texas/1844932149?i=1844932150&uo=2"
+          "title": "Choose Your Curse",
+          "artist": "Egyptian Pharaoh",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/24/93/ad2493c7-3252-ce4b-4260-538f07d035e8/059442205757.png/170x170bb.png",
+          "link": "https://music.apple.com/za/album/choose-your-curse/6839796707?i=6839796708&uo=2"
         }
       ],
       "movies": [
@@ -2170,10 +2160,10 @@
           "link": "https://itunes.apple.com/za/movie/the-odyssey-2026/id6822007631?uo=2"
         },
         {
-          "title": "Spider-Man: Brand New Day",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
-          "link": "https://itunes.apple.com/za/movie/spider-man-brand-new-day/id6793590242?uo=2"
+          "title": "Heart of the Beast",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/za/movie/heart-of-the-beast/id6812460052?uo=2"
         },
         {
           "title": "The Hunger Games",
@@ -2244,22 +2234,28 @@
       "radioName": "ABC Triple J",
       "articles": [
         {
-          "title": "Dawn Fraser fired up for 1956 Melbourne Olympics reunion",
-          "link": "https://www.abc.net.au/news/2026-11-22/dawn-fraser-to-attend-1956-melbourne-olympics-70th-anniversary/107413872",
-          "desc": "Swimming legend Dawn Fraser will join a big Olympic gathering at the MCG to celebrate today's 70th anniversary of the Melbourne Games...."
+          "title": "F1 drivers left sheepish after being asked if Qatar is 'more dangerous'",
+          "link": "https://www.abc.net.au/news/2026-11-29/george-russell-and-lando-norris-qatar-fia-president/107439594",
+          "desc": "Formula 1 drivers George Russell and Lando Norris have been caught in an awkward moment with the president of motorsport's governing body, after being asked if Qatar is \"more dangerous\" than other venues...."
         },
         {
-          "title": "Alcaraz digs deep to beat Shelton and reach ATP Finals decider",
-          "link": "https://www.abc.net.au/news/2026-11-22/alcaraz-digs-deep-to-beat-shelton-and-reach-atp-finals-decider/107413742",
-          "desc": "Carlos Alcaraz reaches the decider of the ATP Finals for the second straight year, but he is made to work by American Ben Shelton before prevailing in three sets...."
+          "title": "Roosters will travel to England for World Club Challenge",
+          "link": "https://www.abc.net.au/news/2026-11-29/roosters-will-travel-to-england-for-world-club-challenge/107439476",
+          "desc": "The Sydney Roosters will attempt to end Australia's recent surprising drought in the World Club Challenge when the NRL champs travel to England next year in a bid to down Super League winners Wakefield Trinity...."
         },
         {
-          "title": "England thrash All Blacks after Moody faces haka with team",
-          "link": "https://www.abc.net.au/news/2026-11-22/england-beat-nz-all-blacks-former-skipper-lewis-moody-haka-mnd/107413688",
-          "desc": "Emotional scenes at Twickenham, as England thrashes the All Blacks after former skipper Lewis Moody — who has Motor Neurone Disease — joins the team to face the haka...."
+          "title": "Retiring world champion's bike catches fire in his final race weekend",
+          "link": "https://www.abc.net.au/news/2026-11-29/marc-marquez-bike-fire-motogp-sprint-race/107439470",
+          "desc": "Retiring MotoGP world champion Marc Marquez is forced to leap off his Ducati before the start of the final sprint of his career after the bike caught fire when the starting lights failed to go out...."
         }
       ],
       "songs": [
+        {
+          "title": "Flower In A Hurricane",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+          "link": "https://music.apple.com/au/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=2"
+        },
         {
           "title": "Babydoll",
           "artist": "Jamie Miller",
@@ -2267,28 +2263,22 @@
           "link": "https://music.apple.com/au/album/babydoll/6794168372?i=6794168373&uo=2"
         },
         {
-          "title": "Choosin' Texas",
-          "artist": "Ella Langley",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
-          "link": "https://music.apple.com/au/album/choosin-texas/1844932149?i=1844932150&uo=2"
-        },
-        {
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-          "link": "https://music.apple.com/au/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
-        },
-        {
-          "title": "Just A Woman",
-          "artist": "Lainey Wilson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/13/5d/92135d81-90ce-eed6-76ba-c9cc2d35f613/4099964306293.jpg/170x170bb.png",
-          "link": "https://music.apple.com/au/album/just-a-woman/6831322525?i=6831322526&uo=2"
-        },
-        {
           "title": "Movin' To The Sun",
           "artist": "HUGEL, Imael Angel & Ultra Naté",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
           "link": "https://music.apple.com/au/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
+        },
+        {
+          "title": "Mama, Can You Hear Me",
+          "artist": "Everen Hale",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/170x170bb.png",
+          "link": "https://music.apple.com/au/album/mama-can-you-hear-me/6804471042?i=6804471044&uo=2"
+        },
+        {
+          "title": "Choosin' Texas",
+          "artist": "Ella Langley",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
+          "link": "https://music.apple.com/au/album/choosin-texas/1844932149?i=1844932150&uo=2"
         }
       ],
       "movies": [
@@ -2299,28 +2289,28 @@
           "link": "https://itunes.apple.com/au/movie/the-odyssey-2026/id6822007631?uo=2"
         },
         {
-          "title": "Heart of the Beast",
-          "artist": "David Ayer",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/au/movie/heart-of-the-beast/id6812460052?uo=2"
-        },
-        {
-          "title": "Verity",
-          "artist": "Michael Showalter",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-          "link": "https://itunes.apple.com/au/movie/verity/id6808034868?uo=2"
-        },
-        {
           "title": "Spider-Man: Brand New Day",
           "artist": "Destin Daniel Cretton",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
           "link": "https://itunes.apple.com/au/movie/spider-man-brand-new-day/id6793590242?uo=2"
         },
         {
-          "title": "The End of Oak Street",
-          "artist": "David Robert Mitchell",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/115x170bb.png",
-          "link": "https://itunes.apple.com/au/movie/the-end-of-oak-street/id6788867495?uo=2"
+          "title": "Heart of the Beast",
+          "artist": "David Ayer",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/au/movie/heart-of-the-beast/id6812460052?uo=2"
+        },
+        {
+          "title": "Primetime",
+          "artist": "Lance Oppenheim",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/77/d4/44/77d4442a-1c79-4b0c-167a-365c7e9d11cd/A24-Primetime-V-2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/au/movie/primetime/id6829278353?uo=2"
+        },
+        {
+          "title": "Verity",
+          "artist": "Michael Showalter",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/au/movie/verity/id6808034868?uo=2"
         }
       ],
       "books": [
@@ -2380,34 +2370,34 @@
       ],
       "songs": [
         {
-          "title": "Choosin' Texas",
-          "artist": "Ella Langley",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
-          "link": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150&uo=2"
-        },
-        {
           "title": "Babydoll",
           "artist": "Jamie Miller",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/170x170bb.png",
           "link": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373&uo=2"
         },
         {
-          "title": "Stop The Wedding!",
-          "artist": "Ashe",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/170x170bb.png",
-          "link": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687&uo=2"
+          "title": "Choosin' Texas",
+          "artist": "Ella Langley",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
+          "link": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150&uo=2"
         },
         {
-          "title": "Just A Woman",
-          "artist": "Lainey Wilson",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/13/5d/92135d81-90ce-eed6-76ba-c9cc2d35f613/4099964306293.jpg/170x170bb.png",
-          "link": "https://music.apple.com/nz/album/just-a-woman/6831322525?i=6831322526&uo=2"
+          "title": "Movin' To The Sun",
+          "artist": "HUGEL, Imael Angel & Ultra Naté",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
+          "link": "https://music.apple.com/nz/album/movin-to-the-sun/6769069923?i=6769070199&uo=2"
         },
         {
-          "title": "Rise Slow",
-          "artist": "Kimo Sounds",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/170x170bb.png",
-          "link": "https://music.apple.com/nz/album/rise-slow/6789752111?i=6789752112&uo=2"
+          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
+          "link": "https://music.apple.com/nz/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=2"
+        },
+        {
+          "title": "Promiscuous (feat. Timbaland)",
+          "artist": "Nelly Furtado",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/170x170bb.png",
+          "link": "https://music.apple.com/nz/album/promiscuous-feat-timbaland/1442463545?i=1442463848&uo=2"
         }
       ],
       "movies": [
@@ -2418,28 +2408,28 @@
           "link": "https://itunes.apple.com/nz/movie/the-odyssey-2026/id6822007631?uo=2"
         },
         {
+          "title": "Spider-Man: Brand New Day",
+          "artist": "Destin Daniel Cretton",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
+          "link": "https://itunes.apple.com/nz/movie/spider-man-brand-new-day/id6793590242?uo=2"
+        },
+        {
           "title": "Heart of the Beast",
           "artist": "David Ayer",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/27/10/b1271002-3bc3-d83d-8aae-46a60e89688f/Heart_of_the_Beast_US_2000x3000.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/nz/movie/heart-of-the-beast/id6812460052?uo=2"
         },
         {
+          "title": "Primetime",
+          "artist": "Lance Oppenheim",
+          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/77/d4/44/77d4442a-1c79-4b0c-167a-365c7e9d11cd/A24-Primetime-V-2000x3000.jpg/115x170bb.png",
+          "link": "https://itunes.apple.com/nz/movie/primetime/id6829278353?uo=2"
+        },
+        {
           "title": "Verity",
           "artist": "Michael Showalter",
           "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
           "link": "https://itunes.apple.com/nz/movie/verity/id6808034868?uo=2"
-        },
-        {
-          "title": "The End of Oak Street",
-          "artist": "David Robert Mitchell",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/115x170bb.png",
-          "link": "https://itunes.apple.com/nz/movie/the-end-of-oak-street/id6788867495?uo=2"
-        },
-        {
-          "title": "Spider-Man: Brand New Day",
-          "artist": "Destin Daniel Cretton",
-          "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
-          "link": "https://itunes.apple.com/nz/movie/spider-man-brand-new-day/id6793590242?uo=2"
         }
       ],
       "books": [
